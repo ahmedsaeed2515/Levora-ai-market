@@ -4,28 +4,31 @@ import React, { useState } from "react";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import {
-  SparklesIcon,
   CheckIcon,
   ArrowLeftIcon,
   XIcon,
   StarIcon,
   TruckIcon,
-  ShieldCheckIcon,
+  HeadphonesIllustration,
+  WatchIllustration,
+  FoodProcessorIllustration,
+  StylerIllustration,
 } from "@/components/ui/Icons";
 
 interface Product {
   id: number;
   name: string;
   category: string;
-  image: string;
+  illustration: React.ReactNode;
   wholesalePrice: number;
   suggestedPrice: number;
   commission: number;
   stock: number;
   rating: number;
-  ordersCount: number;
+  deliveryRate: string;
   features: string[];
   description: string;
+  marketingTip: string;
 }
 
 export function Products() {
@@ -35,269 +38,269 @@ export function Products() {
     {
       id: 1,
       name: "سماعة لاسلكية عازلة للضوضاء Pro",
-      category: "إلكترونيات",
-      image: "🎧",
+      category: "إلكترونيات واكسسوارات",
+      illustration: <HeadphonesIllustration className="w-24 h-24" />,
       wholesalePrice: 420,
       suggestedPrice: 699,
-      commission: 279,
+      commission: 214,
       stock: 1450,
       rating: 4.9,
-      ordersCount: 840,
+      deliveryRate: "89% تسليم ناجح",
       features: [
         "عزل ضوضاء هجين نشط ANC",
-        "بطارية تدوم حتى 36 ساعة",
-        "مقاومة لرذاذ الماء IPX5",
+        "بطارية تدوم حتى 36 ساعة تشغيل",
         "ميكروفون مزدوج للمكالمات النقية",
+        "ضمان استبدال فوري 14 يومًا",
       ],
       description:
-        "من أفضل المنتجات مبيعاً بمعدل تسليم يتجاوز 88%. طلب عالٍ في جميع المحافظات وهامش ربح ممتاز للمسوق.",
+        "المنتج الأكثر طلباً في السوق حالياً. فحص جودة صارم ومخزون متجدد باستمرار في مخازن القاهرة والإسكندرية.",
+      marketingTip: "أفضل زاوية تسويقية: التركيز على عزل الصوت ونقاء المكالمات للطلبة والموظفين.",
     },
     {
       id: 2,
       name: "ساعة ذكية رياضية Ultra Amoled",
-      category: "إلكترونيات",
-      image: "⌚",
+      category: "إلكترونيات واكسسوارات",
+      illustration: <WatchIllustration className="w-24 h-24" />,
       wholesalePrice: 580,
-      suggestedPrice: 990,
-      commission: 410,
+      suggestedPrice: 950,
+      commission: 320,
       stock: 920,
       rating: 4.8,
-      ordersCount: 1120,
+      deliveryRate: "86% تسليم ناجح",
       features: [
-        "شاشة Amoled عالية السطوع تحت الشمس",
-        "متابعة دقات القلب والأكسجين والنوم",
+        "شاشة Amoled واضحة تحت أشعة الشمس",
         "إجراء واستقبال المكالمات بالبلوتوث",
-        "أكثر من 100 وضع رياضي",
+        "حساسات متطورة للنبض والأكسجين",
+        "متوافقة مع iOS وأندرويد بالكامل",
       ],
       description:
-        "منتج تريندي يحقق معدلات تحويل قياسية في إعلانات تيك توك وفيسبوك. يأتي مع ضمان استبدال مجاني.",
+        "تحقق معدلات تحويل قياسية في إعلانات تيك توك وفيسبوك. عمولة مجزية وهامش ربح ممتاز للمسوق.",
+      marketingTip: "أفضل زاوية تسويقية: استعراض مظهرها الفاخر وإجراء مكالمة هاتفية حقيقية بالفيديو.",
     },
     {
       id: 3,
-      name: "مفرمة ومحضر طعام متعدد الاستخدام 3 لتر",
+      name: "محضر ومفرمة طعام ستانلس 3 لتر",
       category: "المنزل والمطبخ",
-      image: "🥣",
+      illustration: <FoodProcessorIllustration className="w-24 h-24" />,
       wholesalePrice: 310,
       suggestedPrice: 549,
-      commission: 239,
+      commission: 185,
       stock: 2100,
       rating: 4.9,
-      ordersCount: 1650,
+      deliveryRate: "93% تسليم ناجح",
       features: [
-        "وعاء ستانلس ستيل غير قابل للكسر",
-        "محرك نحاسي قوي 500 واط",
-        "4 شفرات حادة من التيتانيوم",
-        "سرعتان للفرم والتقطيع الناعم والخشن",
+        "وعاء ستانلس ستيل قوي غير قابل للكسر",
+        "محرك نحاسي فائق القوة 500 واط",
+        "4 شفرات تيتانيوم حادة وسهلة التنظيف",
+        "معدل تأكيد كول سنتر استثنائي 94%",
       ],
       description:
-        "المنتج الأكثر طلباً لربات البيوت. فيديوهات تسويقية جاهزة ومعدل تأكيد كول سنتر 93%.",
+        "منتج أساسي لكل منزل مصري. إقبال واسع وتأكيد فوري من فريق الكول سنتر مع معدل تسليم قياسي.",
+      marketingTip: "أفضل زاوية تسويقية: تجربة فرم اللحوم والخضار في 10 ثوانٍ بالفيديو.",
     },
     {
       id: 4,
       name: "مجفف ومصفف شعر احترافي 5 في 1",
       category: "العناية والجمال",
-      image: "💇‍♀️",
+      illustration: <StylerIllustration className="w-24 h-24" />,
       wholesalePrice: 490,
       suggestedPrice: 850,
-      commission: 360,
+      commission: 295,
       stock: 1300,
-      rating: 4.7,
-      ordersCount: 980,
+      rating: 4.8,
+      deliveryRate: "88% تسليم ناجح",
       features: [
         "5 رؤوس تبديل لتجفيف وفرد وتجعيد الشعر",
         "تقنية الأيونات السالبة لمنع الهيشان",
         "3 مستويات للحرارة وسرعة الهواء",
-        "سلك دوار 360 درجة لسهولة الحركة",
+        "سلك دوار 360 درجة لسهولة الاستخدام",
       ],
       description:
-        "منتج مميز لجمهور الفتيات والعرائس. جاذبية بصرية عالية في الفيديوهات الإعلانية وعمولة مرتفعة.",
+        "منتج تريندي يحقق مبيعات قوية لفئة الفتيات والعرائس مع هامش ربح مرتفع وإقبال واسع على مدار العام.",
+      marketingTip: "أفضل زاوية تسويقية: مقارنة سرعة تصفيف الشعر قبل وبعد في ثوانٍ.",
     },
   ];
 
   return (
-    <section id="products" className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E4E7EC]">
+    <section id="products" className="py-24 md:py-32 bg-[#FFFFFF] border-b border-[#E2E5EC]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl text-right">
-            <Badge variant="cobalt" size="md" className="mb-4">
-              كتالوج المنتجات الحصري
-            </Badge>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111318] tracking-tight">
-              منتجات جاهزة تبدأ تسوّقها اليوم.
+            <span className="text-xs font-bold text-[#2B54E8] uppercase tracking-wider block mb-2">
+              كتالوج المنتجات الحصرية
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0D12] tracking-tight">
+              منتجات رابحة تبدأ تسويقها فورًا.
             </h2>
-            <p className="text-base sm:text-lg text-[#626A78] mt-4 leading-relaxed">
-              منتجات تم اختبار جودتها وفحص إقبالها في السوق. نضمن لك توفر المخزون المستمر وسرعة
-              الشحن وخدمة ما بعد البيع.
+            <p className="text-base sm:text-lg text-[#4E5666] mt-4 leading-relaxed">
+              جميع المنتجات مفحوصة الجودة، ومتوفرة بكميات ضخمة في مخازننا، وجاهزة للشحن الفوري إلى
+              عملائك.
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
-            <Badge variant="gold" size="md" className="!font-bold">
-              +1,200 منتج نشط في الكتالوج
+          <div className="flex items-center gap-2 shrink-0">
+            <Badge variant="neutral" size="md">
+              +1,200 منتج متاح بالمخازن
             </Badge>
           </div>
         </div>
 
-        {/* 4 Product Cards Grid */}
+        {/* 4 Real Marketplace Product Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product) => (
             <div
               key={product.id}
-              className="rounded-2xl bg-[#FFFFFF] border border-[#E4E7EC] hover:border-[#315CF5]/40 transition-all duration-300 hover:shadow-xl hover:shadow-black/5 flex flex-col justify-between overflow-hidden group"
+              className="rounded-2xl border border-[#E2E5EC] hover:border-[#2B54E8] transition-all duration-200 flex flex-col justify-between overflow-hidden group bg-white shadow-card hover:shadow-elevated"
             >
-              {/* Product Visual Top */}
-              <div className="relative bg-[#F6F7F9] p-8 flex items-center justify-center h-56 border-b border-[#E4E7EC] group-hover:bg-[#EEF2FF]/30 transition-colors">
-                <span className="text-6xl group-hover:scale-110 transition-transform duration-300">
-                  {product.image}
-                </span>
+              {/* Product Visual */}
+              <div className="relative bg-[#F7F8FA] p-6 flex items-center justify-center h-56 border-b border-[#E2E5EC] group-hover:bg-[#EEF2FE]/40 transition-colors">
+                <div className="group-hover:scale-105 transition-transform duration-200">
+                  {product.illustration}
+                </div>
 
-                {/* Top badges */}
                 <div className="absolute top-3 right-3">
-                  <span className="text-[11px] font-semibold text-[#626A78] bg-white px-2 py-1 rounded-md border border-[#E4E7EC] shadow-2xs">
+                  <span className="text-[11px] font-medium text-[#4E5666] bg-white px-2 py-0.5 rounded-md border border-[#E2E5EC]">
                     {product.category}
                   </span>
                 </div>
 
                 <div className="absolute top-3 left-3">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#10B981] bg-[#ECFDF5] px-2 py-0.5 rounded-full border border-[#10B981]/20">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
+                  <span className="text-[10px] font-bold text-[#047857] bg-[#ECFDF5] px-2 py-0.5 rounded-full border border-[#10B981]/20">
                     متوفر بالمخزن
                   </span>
                 </div>
               </div>
 
-              {/* Product Info Body */}
+              {/* Product Details */}
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center gap-1 text-xs text-[#B78103] mb-1.5 font-medium">
-                    <StarIcon className="w-3.5 h-3.5 fill-current text-[#F2C94C]" />
-                    <span>{product.rating}</span>
-                    <span className="text-[#9CA3AF]">({product.ordersCount} طلب)</span>
+                  <div className="flex items-center justify-between text-xs text-[#8A94A6] mb-2">
+                    <div className="flex items-center gap-1 text-[#B45309] font-medium">
+                      <StarIcon className="w-3.5 h-3.5 fill-current text-[#F59E0B]" />
+                      <span>{product.rating}</span>
+                    </div>
+                    <span className="text-[#047857] font-semibold">{product.deliveryRate}</span>
                   </div>
 
-                  <h3 className="text-base font-bold text-[#111318] group-hover:text-[#315CF5] transition-colors leading-snug mb-4">
+                  <h3 className="text-base font-bold text-[#0B0D12] group-hover:text-[#2B54E8] transition-colors leading-snug mb-4">
                     {product.name}
                   </h3>
 
-                  {/* Pricing Breakdown Grid */}
-                  <div className="bg-[#F9FAFB] p-3 rounded-xl border border-[#E4E7EC]/70 space-y-2 mb-4">
-                    <div className="flex items-center justify-between text-xs text-[#626A78]">
-                      <span>سعر الجملة:</span>
-                      <span className="font-medium font-mono">{product.wholesalePrice} ج.م</span>
-                    </div>
-                    <div className="flex items-center justify-between text-xs text-[#626A78]">
-                      <span>البيع المقترح:</span>
-                      <span className="font-medium font-mono text-[#111318]">
+                  {/* Pricing Matrix */}
+                  <div className="p-3 rounded-xl bg-[#F7F8FA] border border-[#E2E5EC] space-y-1.5 mb-4">
+                    <div className="flex items-center justify-between text-xs text-[#4E5666]">
+                      <span>سعر البيع المقترح:</span>
+                      <span className="font-bold text-[#0B0D12] font-mono">
                         {product.suggestedPrice} ج.م
                       </span>
                     </div>
 
-                    {/* Gold Commission Highlight */}
-                    <div className="pt-2 border-t border-[#E4E7EC] flex items-center justify-between">
-                      <span className="text-xs font-bold text-[#111318]">عمولتك لكل طلب:</span>
-                      <span className="text-sm font-extrabold text-[#B78103] bg-[#FEF8E7] px-2 py-0.5 rounded-md border border-[#F2C94C]/40 font-mono">
+                    <div className="pt-1.5 border-t border-[#E2E5EC] flex items-center justify-between">
+                      <span className="text-xs font-bold text-[#0B0D12]">عمولتك الصافية:</span>
+                      <span className="text-xs font-extrabold text-[#B45309] bg-[#FEF3C7] px-2 py-0.5 rounded-md border border-[#F59E0B]/30 font-mono">
                         +{product.commission} ج.م
                       </span>
                     </div>
                   </div>
                 </div>
 
-                {/* Card Action CTA */}
+                {/* Quick View Button */}
                 <Button
                   variant="outline"
                   size="sm"
                   onClick={() => setSelectedProduct(product)}
-                  className="w-full justify-center group-hover:bg-[#315CF5] group-hover:text-white group-hover:border-[#315CF5] transition-all"
-                  icon={<ArrowLeftIcon className="w-4 h-4" />}
+                  className="w-full justify-center group-hover:bg-[#2B54E8] group-hover:text-white group-hover:border-[#2B54E8]"
+                  icon={<ArrowLeftIcon className="w-3.5 h-3.5" />}
                   iconPosition="left"
                 >
-                  عرض تفاصيل المنتج
+                  تفاصيل المنتج والمواصفات
                 </Button>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Product Details Modal Dialog */}
+        {/* Product Quick View Modal */}
         {selectedProduct && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-            <div className="relative w-full max-w-xl bg-white rounded-2xl border border-[#E4E7EC] shadow-2xl p-6 sm:p-8 text-right max-h-[90vh] overflow-y-auto">
+            <div className="relative w-full max-w-lg bg-white rounded-2xl border border-[#E2E5EC] shadow-2xl p-6 sm:p-8 text-right max-h-[90vh] overflow-y-auto">
               <button
                 type="button"
                 onClick={() => setSelectedProduct(null)}
-                className="absolute top-4 left-4 p-2 text-[#626A78] hover:text-[#111318] hover:bg-[#F6F7F9] rounded-lg transition-colors"
+                className="absolute top-4 left-4 p-2 text-[#8A94A6] hover:text-[#0B0D12] hover:bg-[#F7F8FA] rounded-lg transition-colors"
                 aria-label="إغلاق"
               >
                 <XIcon className="w-5 h-5" />
               </button>
 
-              <div className="flex items-center gap-3 mb-4">
-                <span className="text-4xl">{selectedProduct.image}</span>
+              <div className="flex items-center gap-4 mb-4">
+                <div className="w-16 h-16 rounded-xl bg-[#F7F8FA] flex items-center justify-center shrink-0">
+                  {selectedProduct.illustration}
+                </div>
                 <div>
                   <Badge variant="cobalt" size="sm">
                     {selectedProduct.category}
                   </Badge>
-                  <h3 className="text-xl font-bold text-[#111318] mt-1">
+                  <h3 className="text-lg font-bold text-[#0B0D12] mt-1">
                     {selectedProduct.name}
                   </h3>
                 </div>
               </div>
 
-              <p className="text-sm text-[#626A78] leading-relaxed mb-6">
+              <p className="text-sm text-[#4E5666] leading-relaxed mb-4">
                 {selectedProduct.description}
               </p>
 
-              <div className="grid grid-cols-3 gap-3 p-4 bg-[#F6F7F9] rounded-xl border border-[#E4E7EC] mb-6 text-center">
+              {/* Marketing Angle Banner */}
+              <div className="p-3 rounded-xl bg-[#EEF2FE] border border-[#2B54E8]/20 text-xs text-[#2B54E8] mb-5 leading-relaxed">
+                <strong>💡 نصيحة تسويقية:</strong> {selectedProduct.marketingTip}
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 p-4 bg-[#F7F8FA] rounded-xl border border-[#E2E5EC] mb-5 text-center">
                 <div>
-                  <div className="text-xs text-[#626A78]">سعر الجملة</div>
-                  <div className="text-base font-bold font-mono text-[#111318] mt-0.5">
-                    {selectedProduct.wholesalePrice} ج.م
-                  </div>
-                </div>
-                <div>
-                  <div className="text-xs text-[#626A78]">سعر البيع المقترح</div>
-                  <div className="text-base font-bold font-mono text-[#111318] mt-0.5">
+                  <div className="text-xs text-[#8A94A6]">سعر البيع المقترح</div>
+                  <div className="text-base font-bold font-mono text-[#0B0D12] mt-0.5">
                     {selectedProduct.suggestedPrice} ج.م
                   </div>
                 </div>
-                <div className="bg-[#FEF8E7] rounded-lg p-1 border border-[#F2C94C]/40">
-                  <div className="text-xs text-[#B78103] font-semibold">عمولتك الصافية</div>
-                  <div className="text-base font-extrabold font-mono text-[#B78103] mt-0.5">
+                <div className="bg-[#FEF3C7] rounded-lg p-1.5 border border-[#F59E0B]/30">
+                  <div className="text-xs text-[#B45309] font-bold">عمولتك لكل أوردر</div>
+                  <div className="text-lg font-black font-mono text-[#B45309] mt-0.5">
                     +{selectedProduct.commission} ج.م
                   </div>
                 </div>
               </div>
 
               <div className="mb-6">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-[#111318] mb-3">
-                  أبرز المواصفات الفنية:
+                <h4 className="text-xs font-bold uppercase tracking-wider text-[#0B0D12] mb-2.5">
+                  المواصفات والضمانات:
                 </h4>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <div className="space-y-1.5">
                   {selectedProduct.features.map((feat, i) => (
                     <div
                       key={i}
-                      className="flex items-center gap-2 text-xs text-[#626A78] bg-[#F9FAFB] p-2 rounded-lg border border-[#E4E7EC]/60"
+                      className="flex items-center gap-2 text-xs text-[#4E5666] bg-[#F7F8FA] p-2 rounded-lg border border-[#E2E5EC]/80"
                     >
-                      <CheckIcon className="w-4 h-4 text-[#10B981] shrink-0" />
+                      <CheckIcon className="w-3.5 h-3.5 text-[#047857] shrink-0" />
                       <span>{feat}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="flex items-center justify-between pt-4 border-t border-[#E4E7EC]">
-                <div className="flex items-center gap-2 text-xs text-[#626A78]">
-                  <TruckIcon className="w-4 h-4 text-[#315CF5]" />
-                  <span>تأكيد وشحن فوري لكل المحافظات</span>
+              <div className="flex items-center justify-between pt-4 border-t border-[#E2E5EC]">
+                <div className="flex items-center gap-2 text-xs text-[#4E5666]">
+                  <TruckIcon className="w-4 h-4 text-[#2B54E8]" />
+                  <span>شحن لكل المحافظات</span>
                 </div>
                 <Button
                   variant="cobalt"
                   size="md"
                   onClick={() => setSelectedProduct(null)}
-                  className="font-bold"
+                  className="font-bold text-xs"
                 >
-                  ابدأ تسويق المنتج الآن
+                  ابدأ التسويق الآن
                 </Button>
               </div>
             </div>

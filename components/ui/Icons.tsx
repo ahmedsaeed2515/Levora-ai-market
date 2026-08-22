@@ -2,7 +2,7 @@ import React from "react";
 
 export function CheckIcon({ className = "w-5 h-5" }: { className?: string }) {
   return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
+    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={2.2} stroke="currentColor">
       <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
     </svg>
   );
@@ -27,7 +27,7 @@ export function ArrowRightIcon({ className = "w-5 h-5" }: { className?: string }
 export function SparklesIcon({ className = "w-5 h-5" }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z" />
     </svg>
   );
 }
@@ -120,14 +120,6 @@ export function HeadphonesIcon({ className = "w-5 h-5" }: { className?: string }
   );
 }
 
-export function LayersIcon({ className = "w-5 h-5" }: { className?: string }) {
-  return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M6.429 9.75 2.25 12l9.75 5.25 9.75-5.25-4.179-2.25m0 0L12 14.25 6.429 9.75m11.142 0-5.571-3-5.571 3m11.142 0L21.75 7.5 12 2.25 2.25 7.5l4.179 2.25m0 4.5L2.25 16.5l9.75 5.25 9.75-5.25-4.179-2.25m0 0L12 18.75l-5.571-4.5" />
-    </svg>
-  );
-}
-
 export function BellIcon({ className = "w-5 h-5" }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
@@ -140,14 +132,6 @@ export function GlobeIcon({ className = "w-5 h-5" }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
       <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
-    </svg>
-  );
-}
-
-export function SlidersIcon({ className = "w-5 h-5" }: { className?: string }) {
-  return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M6 13.5V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m12-3V3.75m0 9.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 3.75V16.5m-6-9V3.75m0 3.75a1.5 1.5 0 0 1 0 3m0-3a1.5 1.5 0 0 0 0 3m0 9.75V10.5" />
     </svg>
   );
 }
@@ -184,14 +168,6 @@ export function StarIcon({ className = "w-4 h-4" }: { className?: string }) {
   );
 }
 
-export function PlayIcon({ className = "w-4 h-4" }: { className?: string }) {
-  return (
-    <svg className={className} fill="currentColor" viewBox="0 0 24 24">
-      <path d="M8 5v14l11-7z" />
-    </svg>
-  );
-}
-
 /* Integrations Logos */
 export function ShopifyIcon({ className = "w-6 h-6" }: { className?: string }) {
   return (
@@ -221,6 +197,61 @@ export function WebhookIcon({ className = "w-6 h-6" }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor">
       <path strokeLinecap="round" strokeLinejoin="round" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244" />
+    </svg>
+  );
+}
+
+/* High-End Vector Product Illustrations */
+export function HeadphonesIllustration({ className = "w-28 h-28" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 120 120" fill="none">
+      <circle cx="60" cy="60" r="50" fill="#EEF2FE" />
+      <path d="M35 62C35 48.1929 46.1929 37 60 37C73.8071 37 85 48.1929 85 62V72C85 75.3137 82.3137 78 79 78H77C74.7909 78 73 76.2091 73 74V62C73 59.7909 74.7909 58 77 58H81V62C81 50.402 71.598 41 60 41C48.402 41 39 50.402 39 62V58H43C45.2091 58 47 59.7909 47 62V74C47 76.2091 45.2091 78 43 78H41C37.6863 78 35 75.3137 35 72V62Z" fill="#111318" />
+      <rect x="33" y="58" width="12" height="20" rx="4" fill="#2B54E8" />
+      <rect x="75" y="58" width="12" height="20" rx="4" fill="#2B54E8" />
+      <circle cx="39" cy="68" r="2.5" fill="#FFFFFF" />
+      <circle cx="81" cy="68" r="2.5" fill="#FFFFFF" />
+    </svg>
+  );
+}
+
+export function WatchIllustration({ className = "w-28 h-28" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 120 120" fill="none">
+      <circle cx="60" cy="60" r="50" fill="#FEF3C7" />
+      <rect x="50" y="22" width="20" height="20" rx="4" fill="#2B54E8" />
+      <rect x="50" y="78" width="20" height="20" rx="4" fill="#2B54E8" />
+      <rect x="42" y="38" width="36" height="44" rx="10" fill="#111318" stroke="#374151" strokeWidth="2" />
+      <rect x="46" y="42" width="28" height="36" rx="6" fill="#1E2230" />
+      <circle cx="60" cy="60" r="10" stroke="#F59E0B" strokeWidth="2" strokeDasharray="4 2" />
+      <text x="60" y="63" fontSize="8" fontWeight="bold" fill="#FFFFFF" textAnchor="middle" fontFamily="monospace">10:45</text>
+    </svg>
+  );
+}
+
+export function FoodProcessorIllustration({ className = "w-28 h-28" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 120 120" fill="none">
+      <circle cx="60" cy="60" r="50" fill="#ECFDF5" />
+      <rect x="45" y="30" width="30" height="10" rx="3" fill="#111318" />
+      <path d="M40 40H80L74 80H46L40 40Z" fill="#E2E8F0" stroke="#94A3B8" strokeWidth="2" />
+      <rect x="42" y="80" width="36" height="14" rx="4" fill="#2B54E8" />
+      <circle cx="60" cy="87" r="3" fill="#FFFFFF" />
+      <path d="M54 55L66 65M66 55L54 65" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function StylerIllustration({ className = "w-28 h-28" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 120 120" fill="none">
+      <circle cx="60" cy="60" r="50" fill="#FDF2F8" />
+      <rect x="54" y="50" width="12" height="45" rx="5" fill="#111318" />
+      <rect x="52" y="25" width="16" height="25" rx="6" fill="#DB2777" />
+      <circle cx="60" cy="62" r="2" fill="#F59E0B" />
+      <line x1="56" y1="30" x2="64" y2="30" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="56" y1="35" x2="64" y2="35" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="56" y1="40" x2="64" y2="40" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
   );
 }

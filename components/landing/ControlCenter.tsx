@@ -2,17 +2,7 @@
 
 import React, { useState } from "react";
 import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
-import {
-  TrendingUpIcon,
-  PackageIcon,
-  TruckIcon,
-  PhoneCallIcon,
-  WalletIcon,
-  SparklesIcon,
-  ArrowLeftIcon,
-  CheckIcon,
-} from "@/components/ui/Icons";
+import { TrendingUpIcon } from "@/components/ui/Icons";
 
 export function ControlCenter() {
   const [activeFilter, setActiveFilter] = useState<"all" | "delivered" | "confirmed">("all");
@@ -23,37 +13,37 @@ export function ControlCenter() {
       product: "سماعة لاسلكية عازلة Pro",
       customer: "محمود أ.",
       governorate: "القاهرة (مدينة نصر)",
-      commission: 279,
+      commission: 214,
       status: "delivered",
       statusLabel: "تم التسليم",
-      time: "منذ 10 دقائق",
+      time: "منذ 10 د",
     },
     {
       id: "#2844",
       product: "ساعة ذكية رياضية Ultra",
       customer: "سارة م.",
       governorate: "الجيزة (الدقي)",
-      commission: 410,
+      commission: 320,
       status: "shipping",
       statusLabel: "جاري الشحن",
-      time: "منذ 25 دقيقة",
+      time: "منذ 25 د",
     },
     {
       id: "#2843",
-      product: "مفرمة ومحضر طعام 3 لتر",
+      product: "محضر ومفرمة طعام 3 لتر",
       customer: "أحمد س.",
       governorate: "الإسكندرية (سموحة)",
-      commission: 239,
+      commission: 185,
       status: "confirmed",
       statusLabel: "تم التأكيد",
-      time: "منذ 40 دقيقة",
+      time: "منذ 40 د",
     },
     {
       id: "#2842",
-      product: "مجفف ومصفف شعر 5 في 1",
+      product: "سماعة لاسلكية عازلة Pro",
       customer: "نورهان ع.",
       governorate: "الدقهلية (المنصورة)",
-      commission: 360,
+      commission: 214,
       status: "delivered",
       statusLabel: "تم التسليم",
       time: "منذ ساعة",
@@ -66,112 +56,104 @@ export function ControlCenter() {
       : recentOrders.filter((o) => o.status === activeFilter);
 
   const governorateStats = [
-    { name: "القاهرة الكبرى", orders: 480, percentage: 38, color: "bg-[#315CF5]" },
-    { name: "الإسكندرية والساحل", orders: 270, percentage: 22, color: "bg-[#6085FF]" },
+    { name: "القاهرة الكبرى", orders: 480, percentage: 38, color: "bg-[#2B54E8]" },
+    { name: "الإسكندرية والساحل", orders: 270, percentage: 22, color: "bg-[#4B72FA]" },
     { name: "محافظات الدلتا", orders: 240, percentage: 19, color: "bg-[#10B981]" },
-    { name: "مدن القناة", orders: 150, percentage: 12, color: "bg-[#F2C94C]" },
-    { name: "محافظات الصعيد", orders: 110, percentage: 9, color: "bg-[#8B5CF6]" },
+    { name: "مدن القناة والصعيد", orders: 250, percentage: 21, color: "bg-[#F59E0B]" },
   ];
 
   return (
     <section
       id="control-center"
-      className="py-24 md:py-32 bg-[#090A0D] relative border-b border-[#252932] overflow-hidden"
+      className="py-24 md:py-32 bg-[#08090C] text-white border-b border-[#1E2230] relative"
     >
-      {/* Ambient background glows */}
-      <div className="absolute top-1/3 left-1/4 w-[600px] h-[600px] bg-[#315CF5]/10 rounded-full blur-[150px] pointer-events-none" />
-      <div className="absolute inset-0 bg-grid-dark opacity-35 pointer-events-none" />
-
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <Badge variant="cobalt" size="md" className="mb-4">
-            غرفة التحكم الرقمية
+            غرفة التحكم والمتابعة
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight mb-5">
-            كل تجارتك قدامك في شاشة واحدة.
+            كل تجارتك قدامك بوضوح.
           </h2>
-          <p className="text-base sm:text-lg text-[#9CA3AF] leading-relaxed">
+          <p className="text-base sm:text-lg text-[#9AA3B4] leading-relaxed">
             الطلبات، الأرباح، المنتجات، وتحليلات الأداء اللحظية. لوحة تحكم ذكية مصممة لتمنحك الرؤية
-            الكاملة لنمو أعمالك بدون تعقيدات.
+            الكاملة لمسار أعمالك.
           </p>
         </div>
 
-        {/* Big Dashboard Showcase Window */}
-        <div className="rounded-2xl bg-[#111318] border border-[#252932] shadow-2xl shadow-black/90 overflow-hidden">
-          {/* Top Bar of the Mock Dashboard */}
-          <div className="flex flex-wrap items-center justify-between px-6 py-4 bg-[#0D0E12] border-b border-[#252932] gap-4">
+        {/* Dashboard Showcase Frame */}
+        <div className="max-w-5xl mx-auto rounded-2xl bg-[#0F1117] border border-[#1E2230] shadow-2xl overflow-hidden">
+          {/* Top Title Bar */}
+          <div className="flex flex-wrap items-center justify-between px-6 py-4 bg-[#0B0C10] border-b border-[#1E2230] gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#315CF5] flex items-center justify-center text-white font-bold text-sm">
+              <div className="w-8 h-8 rounded-lg bg-[#2B54E8] flex items-center justify-center text-white font-bold text-sm">
                 L
               </div>
               <div>
                 <div className="text-sm font-bold text-white flex items-center gap-2">
                   <span>لوحة تحكم المسوق</span>
-                  <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
+                  <span className="w-2 h-2 rounded-full bg-[#10B981]" />
                 </div>
-                <div className="text-[11px] text-[#626A78]">تحديث حي مباشر • أغسطس 2026</div>
+                <div className="text-[11px] text-[#5F677A]">تحديث حي مباشر • 2026</div>
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
-              <span className="text-xs text-[#9CA3AF] hidden sm:inline">الفترة الزمنية:</span>
-              <div className="bg-[#161922] px-3 py-1.5 rounded-lg border border-[#252932] text-xs font-medium text-white flex items-center gap-2">
-                <span>آخر 30 يومًا</span>
-              </div>
+            <div className="bg-[#141721] px-3 py-1 rounded-lg border border-[#1E2230] text-xs text-[#E2E5EC]">
+              آخر 30 يومًا
             </div>
           </div>
 
-          {/* 4 Top KPI Cards */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 p-6 border-b border-[#252932] bg-[#111318]">
-            <div className="bg-[#161922] p-4 rounded-xl border border-[#252932]">
-              <div className="text-xs text-[#9CA3AF] mb-1 font-medium">إجمالي المبيعات</div>
-              <div className="text-2xl sm:text-3xl font-bold text-white font-mono">148,250 <span className="text-xs text-[#626A78]">ج.م</span></div>
-              <div className="flex items-center gap-1 text-[11px] text-[#10B981] mt-2 font-medium">
+          {/* 4 KPI Metrics */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 p-6 border-b border-[#1E2230]">
+            <div className="p-4 rounded-xl bg-[#141721] border border-[#1E2230]">
+              <div className="text-xs text-[#5F677A] mb-1 font-medium">إجمالي المبيعات</div>
+              <div className="text-2xl font-bold text-white font-mono">
+                148,250 <span className="text-xs text-[#5F677A]">ج.م</span>
+              </div>
+              <div className="flex items-center gap-1 text-[11px] text-[#10B981] mt-1.5">
                 <TrendingUpIcon className="w-3.5 h-3.5" />
-                <span>+24% عن الشهر السابق</span>
+                <span>+24% نمو شهري</span>
               </div>
             </div>
 
-            <div className="bg-[#161922] p-4 rounded-xl border border-[#F2C94C]/30 relative overflow-hidden">
-              <div className="text-xs text-[#F2C94C] mb-1 font-semibold">صافي العمولات المكتسبة</div>
-              <div className="text-2xl sm:text-3xl font-bold text-[#F2C94C] font-mono">42,680 <span className="text-xs text-[#9CA3AF]">ج.م</span></div>
-              <div className="text-[11px] text-[#9CA3AF] mt-2">جاهزة للسحب الفوري</div>
+            <div className="p-4 rounded-xl bg-[#141721] border border-[#F59E0B]/30">
+              <div className="text-xs text-[#F59E0B] mb-1 font-medium">صافي العمولات</div>
+              <div className="text-2xl font-bold text-[#F59E0B] font-mono">
+                42,680 <span className="text-xs text-[#9AA3B4]">ج.م</span>
+              </div>
+              <div className="text-[11px] text-[#9AA3B4] mt-1.5">جاهزة للسحب الفوري</div>
             </div>
 
-            <div className="bg-[#161922] p-4 rounded-xl border border-[#252932]">
-              <div className="text-xs text-[#9CA3AF] mb-1 font-medium">نسبة تأكيد الطلبات</div>
-              <div className="text-2xl sm:text-3xl font-bold text-white font-mono">91.4%</div>
-              <div className="text-[11px] text-[#6085FF] mt-2">تأكيد عبر الكول سنتر والواتساب</div>
+            <div className="p-4 rounded-xl bg-[#141721] border border-[#1E2230]">
+              <div className="text-xs text-[#5F677A] mb-1 font-medium">نسبة التأكيد</div>
+              <div className="text-2xl font-bold text-white font-mono">91.4%</div>
+              <div className="text-[11px] text-[#6B8AFF] mt-1.5">كول سنتر وواتساب</div>
             </div>
 
-            <div className="bg-[#161922] p-4 rounded-xl border border-[#252932]">
-              <div className="text-xs text-[#9CA3AF] mb-1 font-medium">نسبة التسليم الفعلي</div>
-              <div className="text-2xl sm:text-3xl font-bold text-white font-mono">84.2%</div>
-              <div className="text-[11px] text-[#10B981] mt-2">شحن وتوصيل فائق السرعة</div>
+            <div className="p-4 rounded-xl bg-[#141721] border border-[#1E2230]">
+              <div className="text-xs text-[#5F677A] mb-1 font-medium">نسبة التسليم</div>
+              <div className="text-2xl font-bold text-white font-mono">84.2%</div>
+              <div className="text-[11px] text-[#10B981] mt-1.5">أعلى من متوسط السوق</div>
             </div>
           </div>
 
-          {/* Main Dashboard Layout: Orders Table & Regional Breakdown */}
+          {/* Orders Feed & Regional Distribution */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 p-6">
-            {/* Left: Recent Orders Live Feed */}
-            <div className="lg:col-span-8 bg-[#161922] rounded-xl border border-[#252932] p-5">
-              <div className="flex flex-wrap items-center justify-between pb-4 border-b border-[#252932] mb-4 gap-2">
+            {/* Recent Orders */}
+            <div className="lg:col-span-8 p-5 rounded-xl bg-[#141721] border border-[#1E2230]">
+              <div className="flex flex-wrap items-center justify-between pb-3 border-b border-[#1E2230] mb-4 gap-2">
                 <div className="flex items-center gap-2">
-                  <h3 className="text-sm font-bold text-white">أحدث حركة للطلبات</h3>
-                  <Badge variant="cobalt" size="sm">
-                    {filteredOrders.length} طلبات
-                  </Badge>
+                  <h3 className="text-sm font-bold text-white">أحدث الطلبات</h3>
+                  <span className="text-xs text-[#5F677A]">({filteredOrders.length} طلبات)</span>
                 </div>
 
-                <div className="flex bg-[#0D0E12] p-0.5 rounded-lg border border-[#252932] text-xs">
+                <div className="flex bg-[#0B0C10] p-0.5 rounded-lg border border-[#1E2230] text-xs">
                   <button
                     type="button"
                     onClick={() => setActiveFilter("all")}
-                    className={`px-3 py-1 rounded-md font-medium transition-all ${
-                      activeFilter === "all"
-                        ? "bg-[#315CF5] text-white"
-                        : "text-[#9CA3AF] hover:text-white"
+                    className={`px-2.5 py-1 rounded font-medium transition-colors cursor-pointer ${
+                      activeFilter === "all" ? "bg-[#2B54E8] text-white" : "text-[#9AA3B4]"
                     }`}
                   >
                     الكل
@@ -179,10 +161,8 @@ export function ControlCenter() {
                   <button
                     type="button"
                     onClick={() => setActiveFilter("delivered")}
-                    className={`px-3 py-1 rounded-md font-medium transition-all ${
-                      activeFilter === "delivered"
-                        ? "bg-[#315CF5] text-white"
-                        : "text-[#9CA3AF] hover:text-white"
+                    className={`px-2.5 py-1 rounded font-medium transition-colors cursor-pointer ${
+                      activeFilter === "delivered" ? "bg-[#2B54E8] text-white" : "text-[#9AA3B4]"
                     }`}
                   >
                     تم التسليم
@@ -190,10 +170,8 @@ export function ControlCenter() {
                   <button
                     type="button"
                     onClick={() => setActiveFilter("confirmed")}
-                    className={`px-3 py-1 rounded-md font-medium transition-all ${
-                      activeFilter === "confirmed"
-                        ? "bg-[#315CF5] text-white"
-                        : "text-[#9CA3AF] hover:text-white"
+                    className={`px-2.5 py-1 rounded font-medium transition-colors cursor-pointer ${
+                      activeFilter === "confirmed" ? "bg-[#2B54E8] text-white" : "text-[#9AA3B4]"
                     }`}
                   >
                     تم التأكيد
@@ -201,39 +179,37 @@ export function ControlCenter() {
                 </div>
               </div>
 
-              {/* Table of Orders */}
               <div className="overflow-x-auto">
                 <table className="w-full text-right text-xs">
                   <thead>
-                    <tr className="text-[#626A78] border-b border-[#252932] pb-2">
-                      <th className="py-2.5 font-medium">رقم الطلب</th>
-                      <th className="py-2.5 font-medium">المنتج</th>
-                      <th className="py-2.5 font-medium">المحافظة</th>
-                      <th className="py-2.5 font-medium">الحالة</th>
-                      <th className="py-2.5 font-medium">العمولة</th>
+                    <tr className="text-[#5F677A] border-b border-[#1E2230] pb-2">
+                      <th className="py-2">رقم الطلب</th>
+                      <th className="py-2">المنتج</th>
+                      <th className="py-2">المحافظة</th>
+                      <th className="py-2">الحالة</th>
+                      <th className="py-2">العمولة</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#252932]/60">
+                  <tbody className="divide-y divide-[#1E2230]/70">
                     {filteredOrders.map((order) => (
-                      <tr key={order.id} className="hover:bg-[#1C2029]/50 transition-colors">
-                        <td className="py-3 font-mono font-bold text-[#6085FF]">{order.id}</td>
-                        <td className="py-3 font-medium text-white">{order.product}</td>
-                        <td className="py-3 text-[#9CA3AF]">{order.governorate}</td>
-                        <td className="py-3">
+                      <tr key={order.id}>
+                        <td className="py-2.5 font-mono text-[#6B8AFF] font-bold">{order.id}</td>
+                        <td className="py-2.5 font-medium text-white">{order.product}</td>
+                        <td className="py-2.5 text-[#9AA3B4]">{order.governorate}</td>
+                        <td className="py-2.5">
                           <span
-                            className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium ${
+                            className={`inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium ${
                               order.status === "delivered"
-                                ? "bg-[#10B981]/15 text-[#34D399] border border-[#10B981]/30"
+                                ? "bg-[#10B981]/15 text-[#34D399]"
                                 : order.status === "shipping"
-                                ? "bg-[#315CF5]/15 text-[#6085FF] border border-[#315CF5]/30"
-                                : "bg-[#F2C94C]/15 text-[#F2C94C] border border-[#F2C94C]/30"
+                                ? "bg-[#2B54E8]/15 text-[#6B8AFF]"
+                                : "bg-[#F59E0B]/15 text-[#F59E0B]"
                             }`}
                           >
-                            <span className="w-1 h-1 rounded-full bg-current" />
                             {order.statusLabel}
                           </span>
                         </td>
-                        <td className="py-3 font-mono font-bold text-[#F2C94C]">
+                        <td className="py-2.5 font-mono font-bold text-[#F59E0B]">
                           +{order.commission} ج.م
                         </td>
                       </tr>
@@ -243,24 +219,21 @@ export function ControlCenter() {
               </div>
             </div>
 
-            {/* Right: Governorates Distribution */}
-            <div className="lg:col-span-4 bg-[#161922] rounded-xl border border-[#252932] p-5 flex flex-col justify-between">
+            {/* Regional Breakdown */}
+            <div className="lg:col-span-4 p-5 rounded-xl bg-[#141721] border border-[#1E2230] flex flex-col justify-between">
               <div>
-                <div className="flex items-center justify-between pb-3 border-b border-[#252932] mb-4">
-                  <h3 className="text-sm font-bold text-white">توزيع المبيعات الجغرافي</h3>
-                  <span className="text-[11px] text-[#626A78]">تغطية شاملة</span>
+                <div className="pb-3 border-b border-[#1E2230] mb-4">
+                  <h3 className="text-sm font-bold text-white">التوزيع الجغرافي للطلبات</h3>
                 </div>
 
-                <div className="space-y-3.5">
+                <div className="space-y-3">
                   {governorateStats.map((item, i) => (
                     <div key={i}>
                       <div className="flex justify-between text-xs mb-1">
-                        <span className="text-[#D1D5DB] font-medium">{item.name}</span>
-                        <span className="text-[#9CA3AF] font-mono">
-                          {item.orders} طلب ({item.percentage}%)
-                        </span>
+                        <span className="text-[#E2E5EC]">{item.name}</span>
+                        <span className="text-[#9AA3B4] font-mono">{item.percentage}%</span>
                       </div>
-                      <div className="w-full h-2 bg-[#0D0E12] rounded-full overflow-hidden">
+                      <div className="w-full h-1.5 bg-[#0B0C10] rounded-full overflow-hidden">
                         <div
                           className={`h-full ${item.color} rounded-full`}
                           style={{ width: `${item.percentage}%` }}
@@ -271,14 +244,9 @@ export function ControlCenter() {
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-[#252932] bg-[#0D0E12] p-3 rounded-xl flex items-center justify-between">
-                <div className="text-xs text-[#9CA3AF]">
-                  <span>أعلى معدل تسليم: </span>
-                  <strong className="text-white">القاهرة (94%)</strong>
-                </div>
-                <Badge variant="emerald" size="sm">
-                  ممتاز
-                </Badge>
+              <div className="mt-5 pt-3 border-t border-[#1E2230] text-xs text-[#9AA3B4] flex items-center justify-between">
+                <span>تغطية 27 محافظة</span>
+                <span className="text-[#10B981] font-semibold">نشط 100%</span>
               </div>
             </div>
           </div>
