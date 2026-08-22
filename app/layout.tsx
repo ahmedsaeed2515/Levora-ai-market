@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+import { IBM_Plex_Sans_Arabic } from "next/font/google";
+import "./globals.css";
+
+const ibmPlexArabic = IBM_Plex_Sans_Arabic({
+  subsets: ["arabic", "latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-ibm-plex-arabic",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "Levora — منصة تشغيل التجارة بالعمولة المتكاملة",
+  description:
+    "سوّق بذكاء وخلّي Levora تشغّل الباقي: اختر منتجات رابحة، روّج لها، ودعنا نتكفل بتأكيد الطلبات والشحن والتحصيل وإيداع العمولات في محفظتك.",
+  keywords: [
+    "Levora",
+    "التجارة بالعمولة",
+    "أفلييت مصر",
+    "دروبشيبينج",
+    "منصة تجارة الكترونية",
+    "تسويق بالعمولة",
+    "تأكيد الطلبات",
+    "شحن وتحصيل",
+  ],
+  authors: [{ name: "Levora Platform" }],
+  creator: "Levora",
+  publisher: "Levora",
+  metadataBase: new URL("https://levora.market"),
+  openGraph: {
+    title: "Levora — سوّق بذكاء وخلّي Levora تشغّل الباقي",
+    description:
+      "منصة تشغيل التجارة بالعمولة الرائدة. منتجات جاهزة، تأكيد فوري للطلبات، شحن لجميع المحافظات، وعمولات شفافة.",
+    url: "https://levora.market",
+    siteName: "Levora",
+    locale: "ar_EG",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Levora — سوّق بالعمولة وخلي التشغيل علينا",
+    description:
+      "منصة تجارة بالعمولة تساعدك تختار المنتجات وتسوقها بينما Levora تدير تأكيد الطلبات والشحن ومتابعة الأرباح.",
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="ar" dir="rtl" className={ibmPlexArabic.variable}>
+      <body className="min-h-screen bg-[#090A0D] text-[#111318] antialiased selection:bg-[#315CF5]/20 selection:text-[#315CF5]">
+        {children}
+      </body>
+    </html>
+  );
+}

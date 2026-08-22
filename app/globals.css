@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --black: #111318;
+  --black-deep: #090A0D;
+  --black-elevated: #161922;
+  --black-card: #13161F;
+  --cobalt: #315CF5;
+  --cobalt-hover: #2449D8;
+  --cobalt-soft: #EEF2FF;
+  --cobalt-glow: rgba(49, 92, 245, 0.15);
+  
+  --background: #F6F7F9;
+  --surface: #FFFFFF;
+  --surface-subtle: #F0F2F5;
+
+  --text-primary: #111318;
+  --text-secondary: #626A78;
+  --text-muted: #8E97A6;
+  
+  --text-dark-primary: #F3F4F6;
+  --text-dark-secondary: #9CA3AF;
+  --text-dark-muted: #6B7280;
+
+  --border: #E4E7EC;
+  --border-light: #ECEEF2;
+  --border-dark: #252932;
+  --border-dark-subtle: #1C2029;
+
+  --accent-gold: #F2C94C;
+  --accent-gold-soft: #FEF8E7;
+  --accent-gold-glow: rgba(242, 201, 76, 0.2);
+  
+  --accent-emerald: #10B981;
+  --accent-emerald-soft: #ECFDF5;
+}
+
+@theme inline {
+  --font-sans: var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
+  --color-brand-black: var(--black);
+  --color-brand-deep: var(--black-deep);
+  --color-brand-cobalt: var(--cobalt);
+  --color-brand-gold: var(--accent-gold);
+}
+
+body {
+  font-family: var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  background-color: var(--black-deep);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism helpers */
+.glass-dark {
+  background: rgba(17, 19, 24, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(228, 231, 236, 0.8);
+}
+
+/* Grid & dot patterns */
+.bg-grid-dark {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-grid-light {
+  background-image: linear-gradient(to right, rgba(17, 19, 24, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(17, 19, 24, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-dots-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Subtle glow effects */
+.glow-cobalt {
+  box-shadow: 0 0 50px -10px rgba(49, 92, 245, 0.25);
+}
+
+.glow-gold {
+  box-shadow: 0 0 30px -5px rgba(242, 201, 76, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090A0D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252932;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #315CF5;
+}
+
+/* Smooth transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Range input styling for profit calculator */
+input[type="range"] {
+  accent-color: #315CF5;
+}
