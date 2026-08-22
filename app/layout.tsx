@@ -54,7 +54,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ar" dir="rtl" className={ibmPlexArabic.variable}>
-      <body className="min-h-screen bg-[#090A0D] text-[#111318] antialiased selection:bg-[#315CF5]/20 selection:text-[#315CF5]">
+      <body className="min-h-screen bg-[#08090D] text-[#F1F5F9] antialiased selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
         {children}
       </body>
     </html>

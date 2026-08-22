@@ -12,102 +12,102 @@ export function Wallet() {
   ];
 
   return (
-    <section className="py-24 md:py-32 bg-[#FFFFFF] border-b border-[#E2E5EC]">
+    <section className="py-24 md:py-32 bg-[#FFFFFF] border-b border-[#E2E6EE]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <Badge variant="gold" size="md" className="mb-4">
-            الشفافية المالية
+            الشفافية المالية المباشرة
           </Badge>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0D12] tracking-tight leading-tight mb-5">
-            كل جنيه واضح بدون خصومات خفية.
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0F172A] tracking-tight leading-tight mb-5">
+            كل جنيه واضح بدون أي خصومات خفية.
           </h2>
-          <p className="text-base sm:text-lg text-[#4E5666] leading-relaxed">
-            السيولة وسرعة السحب هي أساس نموك. مع Levora، كل مليم محسوب بدقة وتصلك أرباحك في مواعيدها
-            المحددة بدون تأخير.
+          <p className="text-base sm:text-lg text-[#475569] leading-relaxed">
+            السيولة وسرعة السحب هي شريان نمو تجارتك. مع Levora، كل مليم محسوب بدقة وتصلك أرباحك في
+            مواعيدها المحددة بدون تأخير.
           </p>
         </div>
 
         {/* 2 Column Financial Layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
           {/* Right: Balances Overview */}
-          <div className="p-7 rounded-2xl bg-[#F7F8FA] border border-[#E2E5EC] flex flex-col justify-between">
+          <div className="p-7 rounded-3xl bg-[#F8F9FB] border border-[#E2E6EE] flex flex-col justify-between shadow-sm">
             <div>
-              <div className="flex items-center justify-between pb-4 border-b border-[#E2E5EC] mb-6">
+              <div className="flex items-center justify-between pb-4 border-b border-[#E2E6EE] mb-6">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-lg bg-[#EEF2FE] flex items-center justify-center text-[#2B54E8]">
+                  <div className="w-10 h-10 rounded-2xl bg-[#CCFBF1]/50 border border-[#0D9488]/20 flex items-center justify-center text-[#0D9488]">
                     <WalletIcon className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="text-base font-bold text-[#0B0D12]">محفظة الأرباح</h3>
-                    <span className="text-xs text-[#8A94A6]">سحب أسبوعي منتظم</span>
+                    <h3 className="text-base font-bold text-[#0F172A]">محفظة أرباح المسوق</h3>
+                    <span className="text-xs text-[#94A3B8]">سحب أسبوعي منتظم</span>
                   </div>
                 </div>
                 <Badge variant="emerald" size="sm">
-                  مفعل ونشط
+                  مفعل وجاهز للسحب
                 </Badge>
               </div>
 
               <div className="space-y-3.5 mb-6">
-                <div className="p-4 rounded-xl bg-white border border-[#E2E5EC] flex items-center justify-between shadow-card">
+                <div className="p-4 rounded-2xl bg-white border border-[#E2E6EE] flex items-center justify-between shadow-xs">
                   <div>
-                    <div className="text-xs text-[#4E5666]">الرصيد المتاح للسحب الفوري</div>
-                    <div className="text-2xl font-bold text-[#0B0D12] font-mono mt-0.5">
-                      12,250 <span className="text-xs text-[#8A94A6]">ج.م</span>
+                    <div className="text-xs text-[#475569] font-medium">الرصيد المتاح للسحب الفوري</div>
+                    <div className="text-2xl font-black text-[#0F172A] font-mono tabular-nums mt-0.5">
+                      12,250 <span className="text-xs text-[#94A3B8]">ج.م</span>
                     </div>
                   </div>
-                  <Button variant="cobalt" size="sm" className="!py-1.5 !px-3 font-semibold !text-xs">
+                  <Button variant="teal" size="sm" className="!py-1.5 !px-3 font-bold !text-xs">
                     طلب سحب
                   </Button>
                 </div>
 
-                <div className="p-4 rounded-xl bg-white border border-[#E2E5EC] flex items-center justify-between shadow-card">
+                <div className="p-4 rounded-2xl bg-white border border-[#E2E6EE] flex items-center justify-between shadow-xs">
                   <div>
-                    <div className="text-xs text-[#4E5666]">قيد التسليم (مع المناديب)</div>
-                    <div className="text-xl font-bold text-[#4E5666] font-mono mt-0.5">
-                      2,480 <span className="text-xs text-[#8A94A6]">ج.م</span>
+                    <div className="text-xs text-[#475569] font-medium">قيد التسليم (مع مناديب الشحن)</div>
+                    <div className="text-xl font-bold text-[#475569] font-mono tabular-nums mt-0.5">
+                      2,480 <span className="text-xs text-[#94A3B8]">ج.م</span>
                     </div>
                   </div>
-                  <span className="text-xs text-[#2B54E8] font-medium bg-[#EEF2FE] px-2 py-0.5 rounded">
+                  <span className="text-xs text-[#0D9488] font-bold bg-[#CCFBF1]/50 px-2 py-0.5 rounded-lg border border-[#0D9488]/20">
                     12 طلب
                   </span>
                 </div>
 
-                <div className="p-4 rounded-xl bg-[#FEF3C7] border border-[#F59E0B]/30 flex items-center justify-between">
+                <div className="p-4 rounded-2xl bg-[#FEF3C7] border border-[#F59E0B]/30 flex items-center justify-between">
                   <div>
-                    <div className="text-xs text-[#B45309] font-medium">الدفعة القادمة</div>
-                    <div className="text-xl font-black text-[#B45309] font-mono mt-0.5">
+                    <div className="text-xs text-[#B45309] font-bold">الدفعة القادمة المجدولة</div>
+                    <div className="text-xl font-black text-[#B45309] font-mono tabular-nums mt-0.5">
                       18,340 <span className="text-xs text-[#B45309]">ج.م</span>
                     </div>
                   </div>
-                  <span className="text-xs font-bold text-[#B45309]">الخميس القادم</span>
+                  <span className="text-xs font-black text-[#B45309]">الخميس القادم</span>
                 </div>
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#E2E5EC] space-y-1.5 text-xs text-[#4E5666]">
+            <div className="pt-4 border-t border-[#E2E6EE] space-y-1.5 text-xs text-[#475569] font-medium">
               <div className="flex items-center gap-1.5">
-                <CheckIcon className="w-3.5 h-3.5 text-[#047857]" />
+                <CheckIcon className="w-3.5 h-3.5 text-[#0D9488]" />
                 <span>تحويل فوري عبر انستاباي InstaPay</span>
               </div>
               <div className="flex items-center gap-1.5">
-                <CheckIcon className="w-3.5 h-3.5 text-[#047857]" />
+                <CheckIcon className="w-3.5 h-3.5 text-[#0D9488]" />
                 <span>سحب على فودافون كاش وكافة المحافظ الإلكترونية</span>
               </div>
               <div className="flex items-center gap-1.5">
-                <CheckIcon className="w-3.5 h-3.5 text-[#047857]" />
+                <CheckIcon className="w-3.5 h-3.5 text-[#0D9488]" />
                 <span>تحويل بنكي مباشر لجميع البنوك المصرية</span>
               </div>
             </div>
           </div>
 
           {/* Left: Single Order Breakdown */}
-          <div className="p-7 rounded-2xl bg-[#F7F8FA] border border-[#E2E5EC] flex flex-col justify-between">
+          <div className="p-7 rounded-3xl bg-[#F8F9FB] border border-[#E2E6EE] flex flex-col justify-between shadow-sm">
             <div>
-              <div className="flex items-center justify-between pb-4 border-b border-[#E2E5EC] mb-6">
+              <div className="flex items-center justify-between pb-4 border-b border-[#E2E6EE] mb-6">
                 <div>
-                  <h3 className="text-base font-bold text-[#0B0D12]">حسبة الأوردر الواحد</h3>
-                  <span className="text-xs text-[#8A94A6]">مثال حقيقي لطلب سماعة Soundcore</span>
+                  <h3 className="text-base font-bold text-[#0F172A]">حسبة الأوردر الواحد بدقة</h3>
+                  <span className="text-xs text-[#94A3B8]">مثال حقيقي لطلب سماعة ANC Pro</span>
                 </div>
                 <Badge variant="neutral" size="sm">
                   طلب #1842
@@ -118,26 +118,26 @@ export function Wallet() {
                 {breakdown.map((item, idx) => (
                   <div
                     key={idx}
-                    className={`p-3.5 rounded-xl border flex items-center justify-between ${
+                    className={`p-3.5 rounded-2xl border flex items-center justify-between ${
                       item.isNet
-                        ? "bg-[#FEF3C7] border-[#F59E0B]/40"
-                        : "bg-white border-[#E2E5EC] shadow-card"
+                        ? "bg-[#FEF3C7] border-[#F59E0B]/40 shadow-xs"
+                        : "bg-white border-[#E2E6EE] shadow-xs"
                     }`}
                   >
                     <span
                       className={`text-sm ${
-                        item.isNet ? "font-bold text-[#B45309]" : "font-medium text-[#0B0D12]"
+                        item.isNet ? "font-black text-[#B45309]" : "font-semibold text-[#0F172A]"
                       }`}
                     >
                       {item.label}
                     </span>
                     <span
-                      className={`font-mono ${
+                      className={`font-mono tabular-nums ${
                         item.isNet
                           ? "font-black text-[#B45309] text-base"
                           : item.isMinus
-                          ? "text-[#DC2626] font-semibold text-sm"
-                          : "font-bold text-[#0B0D12] text-sm"
+                          ? "text-[#DC2626] font-bold text-sm"
+                          : "font-bold text-[#0F172A] text-sm"
                       }`}
                     >
                       {item.amount}
@@ -147,8 +147,8 @@ export function Wallet() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#E2E5EC] flex items-start gap-2.5 text-xs text-[#4E5666]">
-              <ShieldCheckIcon className="w-4 h-4 text-[#2B54E8] shrink-0 mt-0.5" />
+            <div className="pt-4 border-t border-[#E2E6EE] flex items-start gap-2.5 text-xs text-[#475569]">
+              <ShieldCheckIcon className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
               <p>
                 <strong>حماية كاملة:</strong> لا توجد أي مصاريف إدارية أو رسوم خفية تخصم من أرباحك
                 المؤكدة.

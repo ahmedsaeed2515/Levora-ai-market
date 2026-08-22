@@ -10,14 +10,33 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          black: "#111318",
-          deep: "#090A0D",
-          cobalt: "#315CF5",
-          gold: "#F2C94C",
+          dark: "#08090D",
+          surface: "#0F121A",
+          card: "#151923",
+          border: "#1E2433",
+          teal: {
+            DEFAULT: "#0D9488",
+            hover: "#0F766E",
+            light: "#CCFBF1",
+            glow: "rgba(13, 148, 136, 0.18)",
+          },
+          gold: {
+            DEFAULT: "#F59E0B",
+            dark: "#D97706",
+            light: "#FEF3C7",
+            glow: "rgba(245, 158, 11, 0.2)",
+          },
+          emerald: {
+            DEFAULT: "#10B981",
+            dark: "#047857",
+            light: "#ECFDF5",
+          },
+          coral: "#EF4444",
         },
       },
       fontFamily: {
         sans: ["var(--font-ibm-plex-arabic)", "system-ui", "-apple-system", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"],
       },
     },
   },

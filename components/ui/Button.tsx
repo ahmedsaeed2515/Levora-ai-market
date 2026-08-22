@@ -1,7 +1,7 @@
 import React from "react";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "cobalt" | "secondary" | "outline" | "ghost" | "white";
+  variant?: "primary" | "teal" | "gold" | "secondary" | "outline" | "ghost" | "white";
   size?: "sm" | "md" | "lg";
   icon?: React.ReactNode;
   iconPosition?: "left" | "right";
@@ -10,7 +10,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 export function Button({
-  variant = "cobalt",
+  variant = "teal",
   size = "md",
   icon,
   iconPosition = "right",
@@ -19,25 +19,29 @@ export function Button({
   ...props
 }: ButtonProps) {
   const baseClasses =
-    "inline-flex items-center justify-center font-medium rounded-xl transition-all duration-200 active:scale-[0.98] cursor-pointer disabled:opacity-50 disabled:pointer-events-none disabled:cursor-not-allowed select-none";
+    "inline-flex items-center justify-center font-bold rounded-xl transition-all duration-200 active:scale-[0.98] cursor-pointer disabled:opacity-50 disabled:pointer-events-none disabled:cursor-not-allowed select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0D9488] focus-visible:ring-offset-2 focus-visible:ring-offset-[#08090D]";
 
   const sizeClasses = {
     sm: "px-3.5 py-1.5 text-xs gap-1.5",
     md: "px-5 py-2.5 text-sm gap-2",
-    lg: "px-7 py-3.5 text-base gap-2.5 font-semibold",
+    lg: "px-7 py-3.5 text-base gap-2.5",
   };
 
   const variantClasses = {
-    cobalt:
-      "bg-[#315CF5] text-white hover:bg-[#2449D8] shadow-md shadow-[#315CF5]/20 hover:shadow-lg hover:shadow-[#315CF5]/30 focus-visible:ring-2 focus-visible:ring-[#315CF5] focus-visible:ring-offset-2",
+    primary:
+      "bg-[#0D9488] text-white hover:bg-[#0F766E] shadow-md shadow-[#0D9488]/20 hover:shadow-lg hover:shadow-[#0D9488]/30",
+    teal:
+      "bg-[#0D9488] text-white hover:bg-[#0F766E] shadow-md shadow-[#0D9488]/20 hover:shadow-lg hover:shadow-[#0D9488]/30",
+    gold:
+      "bg-[#F59E0B] text-[#08090D] hover:bg-[#D97706] shadow-md shadow-[#F59E0B]/25 font-black hover:shadow-lg",
     secondary:
-      "bg-[#161922] text-[#F3F4F6] hover:bg-[#1F2330] border border-[#252932] hover:border-[#315CF5]/40 focus-visible:ring-2 focus-visible:ring-[#315CF5]",
+      "bg-[#151923] text-[#F1F5F9] hover:bg-[#1C2230] border border-[#1E2433] hover:border-[#0D9488]/50",
     outline:
-      "bg-transparent text-[#111318] hover:bg-[#F6F7F9] border border-[#E4E7EC] hover:border-[#315CF5] dark:text-[#F3F4F6] dark:border-[#252932] dark:hover:bg-[#161922] dark:hover:border-[#315CF5]/50",
+      "bg-transparent text-[#0F172A] hover:bg-[#F8F9FB] border border-[#E2E6EE] hover:border-[#0D9488] dark:text-[#F1F5F9] dark:border-[#1E2433] dark:hover:bg-[#151923] dark:hover:border-[#0D9488]/50",
     ghost:
-      "bg-transparent text-[#626A78] hover:text-[#111318] hover:bg-black/5 dark:text-[#9CA3AF] dark:hover:text-white dark:hover:bg-white/5",
+      "bg-transparent text-[#475569] hover:text-[#0F172A] hover:bg-black/5 dark:text-[#94A3B8] dark:hover:text-white dark:hover:bg-white/5",
     white:
-      "bg-white text-[#111318] hover:bg-[#F6F7F9] shadow-lg shadow-black/10 font-bold",
+      "bg-white text-[#08090D] hover:bg-[#F8F9FB] shadow-xl font-extrabold hover:scale-[1.02]",
   };
 
   return (
@@ -45,9 +49,9 @@ export function Button({
       className={`${baseClasses} ${sizeClasses[size]} ${variantClasses[variant]} ${className}`}
       {...props}
     >
-      {icon && iconPosition === "right" && <span>{icon}</span>}
+      {icon && iconPosition === "right" && <span className="shrink-0">{icon}</span>}
       <span>{children}</span>
-      {icon && iconPosition === "left" && <span>{icon}</span>}
+      {icon && iconPosition === "left" && <span className="shrink-0">{icon}</span>}
     </button>
   );
 }

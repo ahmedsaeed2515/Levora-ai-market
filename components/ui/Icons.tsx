@@ -202,56 +202,63 @@ export function WebhookIcon({ className = "w-6 h-6" }: { className?: string }) {
 }
 
 /* High-End Vector Product Illustrations */
-export function HeadphonesIllustration({ className = "w-28 h-28" }: { className?: string }) {
+export function HeadphonesIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="50" fill="#EEF2FE" />
-      <path d="M35 62C35 48.1929 46.1929 37 60 37C73.8071 37 85 48.1929 85 62V72C85 75.3137 82.3137 78 79 78H77C74.7909 78 73 76.2091 73 74V62C73 59.7909 74.7909 58 77 58H81V62C81 50.402 71.598 41 60 41C48.402 41 39 50.402 39 62V58H43C45.2091 58 47 59.7909 47 62V74C47 76.2091 45.2091 78 43 78H41C37.6863 78 35 75.3137 35 72V62Z" fill="#111318" />
-      <rect x="33" y="58" width="12" height="20" rx="4" fill="#2B54E8" />
-      <rect x="75" y="58" width="12" height="20" rx="4" fill="#2B54E8" />
-      <circle cx="39" cy="68" r="2.5" fill="#FFFFFF" />
-      <circle cx="81" cy="68" r="2.5" fill="#FFFFFF" />
+      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
+      <circle cx="60" cy="60" r="44" fill="#151923" />
+      <path
+        d="M36 62C36 48.7452 46.7452 38 60 38C73.2548 38 84 48.7452 84 62V72C84 75.3137 81.3137 78 78 78H76C73.7909 78 72 76.2091 72 74V62C72 59.7909 73.7909 58 76 58H80V62C80 50.9543 71.0457 42 60 42C48.9543 42 40 50.9543 40 62V58H44C46.2091 58 48 59.7909 48 62V74C48 76.2091 46.2091 78 44 78H42C38.6863 78 36 75.3137 36 72V62Z"
+        fill="#F1F5F9"
+      />
+      <rect x="34" y="58" width="12" height="20" rx="4" fill="#0D9488" />
+      <rect x="74" y="58" width="12" height="20" rx="4" fill="#0D9488" />
+      <circle cx="40" cy="68" r="2.5" fill="#CCFBF1" />
+      <circle cx="80" cy="68" r="2.5" fill="#CCFBF1" />
     </svg>
   );
 }
 
-export function WatchIllustration({ className = "w-28 h-28" }: { className?: string }) {
+export function WatchIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="50" fill="#FEF3C7" />
-      <rect x="50" y="22" width="20" height="20" rx="4" fill="#2B54E8" />
-      <rect x="50" y="78" width="20" height="20" rx="4" fill="#2B54E8" />
-      <rect x="42" y="38" width="36" height="44" rx="10" fill="#111318" stroke="#374151" strokeWidth="2" />
-      <rect x="46" y="42" width="28" height="36" rx="6" fill="#1E2230" />
-      <circle cx="60" cy="60" r="10" stroke="#F59E0B" strokeWidth="2" strokeDasharray="4 2" />
-      <text x="60" y="63" fontSize="8" fontWeight="bold" fill="#FFFFFF" textAnchor="middle" fontFamily="monospace">10:45</text>
+      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
+      <circle cx="60" cy="60" r="44" fill="#151923" />
+      <rect x="50" y="24" width="20" height="18" rx="4" fill="#0D9488" />
+      <rect x="50" y="78" width="20" height="18" rx="4" fill="#0D9488" />
+      <rect x="41" y="38" width="38" height="44" rx="10" fill="#08090D" stroke="#334155" strokeWidth="2" />
+      <rect x="45" y="42" width="30" height="36" rx="6" fill="#151923" />
+      <circle cx="60" cy="60" r="11" stroke="#F59E0B" strokeWidth="2" strokeDasharray="4 2" />
+      <text x="60" y="63" fontSize="8" fontWeight="bold" fill="#F1F5F9" textAnchor="middle" fontFamily="monospace">10:45</text>
     </svg>
   );
 }
 
-export function FoodProcessorIllustration({ className = "w-28 h-28" }: { className?: string }) {
+export function FoodProcessorIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="50" fill="#ECFDF5" />
-      <rect x="45" y="30" width="30" height="10" rx="3" fill="#111318" />
-      <path d="M40 40H80L74 80H46L40 40Z" fill="#E2E8F0" stroke="#94A3B8" strokeWidth="2" />
-      <rect x="42" y="80" width="36" height="14" rx="4" fill="#2B54E8" />
-      <circle cx="60" cy="87" r="3" fill="#FFFFFF" />
-      <path d="M54 55L66 65M66 55L54 65" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
+      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
+      <circle cx="60" cy="60" r="44" fill="#151923" />
+      <rect x="45" y="30" width="30" height="10" rx="3" fill="#F1F5F9" />
+      <path d="M40 40H80L74 78H46L40 40Z" fill="#334155" stroke="#64748B" strokeWidth="2" />
+      <rect x="42" y="78" width="36" height="14" rx="4" fill="#0D9488" />
+      <circle cx="60" cy="85" r="3" fill="#CCFBF1" />
+      <path d="M54 54L66 64M66 54L54 64" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
     </svg>
   );
 }
 
-export function StylerIllustration({ className = "w-28 h-28" }: { className?: string }) {
+export function StylerIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="50" fill="#FDF2F8" />
-      <rect x="54" y="50" width="12" height="45" rx="5" fill="#111318" />
-      <rect x="52" y="25" width="16" height="25" rx="6" fill="#DB2777" />
-      <circle cx="60" cy="62" r="2" fill="#F59E0B" />
-      <line x1="56" y1="30" x2="64" y2="30" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="56" y1="35" x2="64" y2="35" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="56" y1="40" x2="64" y2="40" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
+      <circle cx="60" cy="60" r="44" fill="#151923" />
+      <rect x="54" y="48" width="12" height="46" rx="5" fill="#08090D" stroke="#334155" strokeWidth="1.5" />
+      <rect x="52" y="26" width="16" height="24" rx="6" fill="#F59E0B" />
+      <circle cx="60" cy="62" r="2.5" fill="#0D9488" />
+      <line x1="56" y1="31" x2="64" y2="31" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="56" y1="36" x2="64" y2="36" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="56" y1="41" x2="64" y2="41" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
   );
 }

@@ -37,7 +37,7 @@ export function Products() {
   const products: Product[] = [
     {
       id: 1,
-      name: "سماعة لاسلكية عازلة للضوضاء Pro",
+      name: "سماعة لاسلكية عازلة للضوضاء ANC Pro",
       category: "إلكترونيات واكسسوارات",
       illustration: <HeadphonesIllustration className="w-24 h-24" />,
       wholesalePrice: 420,
@@ -47,8 +47,8 @@ export function Products() {
       rating: 4.9,
       deliveryRate: "89% تسليم ناجح",
       features: [
-        "عزل ضوضاء هجين نشط ANC",
-        "بطارية تدوم حتى 36 ساعة تشغيل",
+        "عزل ضوضاء هجين نشط Hybrid ANC",
+        "بطارية تدوم حتى 36 ساعة تشغيل متواصل",
         "ميكروفون مزدوج للمكالمات النقية",
         "ضمان استبدال فوري 14 يومًا",
       ],
@@ -68,7 +68,7 @@ export function Products() {
       rating: 4.8,
       deliveryRate: "86% تسليم ناجح",
       features: [
-        "شاشة Amoled واضحة تحت أشعة الشمس",
+        "شاشة Amoled عالية السطوع تحت الشمس",
         "إجراء واستقبال المكالمات بالبلوتوث",
         "حساسات متطورة للنبض والأكسجين",
         "متوافقة مع iOS وأندرويد بالكامل",
@@ -122,83 +122,83 @@ export function Products() {
   ];
 
   return (
-    <section id="products" className="py-24 md:py-32 bg-[#FFFFFF] border-b border-[#E2E5EC]">
+    <section id="products" className="py-24 md:py-32 bg-[#FFFFFF] border-b border-[#E2E6EE]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl text-right">
-            <span className="text-xs font-bold text-[#2B54E8] uppercase tracking-wider block mb-2">
+            <span className="text-xs font-bold text-[#0D9488] uppercase tracking-wider block mb-2">
               كتالوج المنتجات الحصرية
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0D12] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0F172A] tracking-tight">
               منتجات رابحة تبدأ تسويقها فورًا.
             </h2>
-            <p className="text-base sm:text-lg text-[#4E5666] mt-4 leading-relaxed">
-              جميع المنتجات مفحوصة الجودة، ومتوفرة بكميات ضخمة في مخازننا، وجاهزة للشحن الفوري إلى
-              عملائك.
+            <p className="text-base sm:text-lg text-[#475569] mt-4 leading-relaxed font-normal">
+              جميع المنتجات مفحوصة الجودة، ومتوفرة بكميات ضخمة في مخازننا، وجاهزة للشحن والتسليم
+              المباشر لعملائك.
             </p>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <Badge variant="neutral" size="md">
+            <Badge variant="teal" size="md">
               +1,200 منتج متاح بالمخازن
             </Badge>
           </div>
         </div>
 
-        {/* 4 Real Marketplace Product Cards */}
+        {/* 4 Studio Product Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product) => (
             <div
               key={product.id}
-              className="rounded-2xl border border-[#E2E5EC] hover:border-[#2B54E8] transition-all duration-200 flex flex-col justify-between overflow-hidden group bg-white shadow-card hover:shadow-elevated"
+              className="rounded-3xl border border-[#E2E6EE] hover:border-[#0D9488] transition-all duration-200 flex flex-col justify-between overflow-hidden group bg-white shadow-sm hover:shadow-xl"
             >
-              {/* Product Visual */}
-              <div className="relative bg-[#F7F8FA] p-6 flex items-center justify-center h-56 border-b border-[#E2E5EC] group-hover:bg-[#EEF2FE]/40 transition-colors">
+              {/* Product Visual Area */}
+              <div className="relative bg-[#F8F9FB] p-6 flex items-center justify-center h-56 border-b border-[#E2E6EE] group-hover:bg-[#CCFBF1]/20 transition-colors">
                 <div className="group-hover:scale-105 transition-transform duration-200">
                   {product.illustration}
                 </div>
 
                 <div className="absolute top-3 right-3">
-                  <span className="text-[11px] font-medium text-[#4E5666] bg-white px-2 py-0.5 rounded-md border border-[#E2E5EC]">
+                  <span className="text-[11px] font-semibold text-[#475569] bg-white px-2 py-0.5 rounded-md border border-[#E2E6EE]">
                     {product.category}
                   </span>
                 </div>
 
                 <div className="absolute top-3 left-3">
-                  <span className="text-[10px] font-bold text-[#047857] bg-[#ECFDF5] px-2 py-0.5 rounded-full border border-[#10B981]/20">
+                  <span className="text-[10px] font-bold text-[#047857] bg-[#ECFDF5] px-2 py-0.5 rounded-full border border-[#10B981]/25">
                     متوفر بالمخزن
                   </span>
                 </div>
               </div>
 
-              {/* Product Details */}
+              {/* Product Details & Economics */}
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center justify-between text-xs text-[#8A94A6] mb-2">
-                    <div className="flex items-center gap-1 text-[#B45309] font-medium">
+                  <div className="flex items-center justify-between text-xs text-[#94A3B8] mb-2">
+                    <div className="flex items-center gap-1 text-[#B45309] font-bold">
                       <StarIcon className="w-3.5 h-3.5 fill-current text-[#F59E0B]" />
                       <span>{product.rating}</span>
                     </div>
                     <span className="text-[#047857] font-semibold">{product.deliveryRate}</span>
                   </div>
 
-                  <h3 className="text-base font-bold text-[#0B0D12] group-hover:text-[#2B54E8] transition-colors leading-snug mb-4">
+                  <h3 className="text-base font-bold text-[#0F172A] group-hover:text-[#0D9488] transition-colors leading-snug mb-4">
                     {product.name}
                   </h3>
 
-                  {/* Pricing Matrix */}
-                  <div className="p-3 rounded-xl bg-[#F7F8FA] border border-[#E2E5EC] space-y-1.5 mb-4">
-                    <div className="flex items-center justify-between text-xs text-[#4E5666]">
+                  {/* Financial Pricing Matrix */}
+                  <div className="p-3 rounded-2xl bg-[#F8F9FB] border border-[#E2E6EE] space-y-1.5 mb-4">
+                    <div className="flex items-center justify-between text-xs text-[#475569]">
                       <span>سعر البيع المقترح:</span>
-                      <span className="font-bold text-[#0B0D12] font-mono">
+                      <span className="font-bold text-[#0F172A] font-mono">
                         {product.suggestedPrice} ج.م
                       </span>
                     </div>
 
-                    <div className="pt-1.5 border-t border-[#E2E5EC] flex items-center justify-between">
-                      <span className="text-xs font-bold text-[#0B0D12]">عمولتك الصافية:</span>
-                      <span className="text-xs font-extrabold text-[#B45309] bg-[#FEF3C7] px-2 py-0.5 rounded-md border border-[#F59E0B]/30 font-mono">
+                    <div className="pt-1.5 border-t border-[#E2E6EE] flex items-center justify-between">
+                      <span className="text-xs font-bold text-[#0F172A]">عمولتك الصافية:</span>
+                      <span className="text-xs font-black text-[#B45309] bg-[#FEF3C7] px-2 py-0.5 rounded-md border border-[#F59E0B]/30 font-mono">
                         +{product.commission} ج.م
                       </span>
                     </div>
@@ -210,7 +210,7 @@ export function Products() {
                   variant="outline"
                   size="sm"
                   onClick={() => setSelectedProduct(product)}
-                  className="w-full justify-center group-hover:bg-[#2B54E8] group-hover:text-white group-hover:border-[#2B54E8]"
+                  className="w-full justify-center group-hover:bg-[#0D9488] group-hover:text-white group-hover:border-[#0D9488] text-xs font-bold"
                   icon={<ArrowLeftIcon className="w-3.5 h-3.5" />}
                   iconPosition="left"
                 >
@@ -221,51 +221,51 @@ export function Products() {
           ))}
         </div>
 
-        {/* Product Quick View Modal */}
+        {/* Product Quick View Drawer Modal */}
         {selectedProduct && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-            <div className="relative w-full max-w-lg bg-white rounded-2xl border border-[#E2E5EC] shadow-2xl p-6 sm:p-8 text-right max-h-[90vh] overflow-y-auto">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+            <div className="relative w-full max-w-lg bg-white rounded-3xl border border-[#E2E6EE] shadow-2xl p-6 sm:p-8 text-right max-h-[90vh] overflow-y-auto">
               <button
                 type="button"
                 onClick={() => setSelectedProduct(null)}
-                className="absolute top-4 left-4 p-2 text-[#8A94A6] hover:text-[#0B0D12] hover:bg-[#F7F8FA] rounded-lg transition-colors"
+                className="absolute top-4 left-4 p-2 text-[#94A3B8] hover:text-[#0F172A] hover:bg-[#F8F9FB] rounded-xl transition-colors cursor-pointer"
                 aria-label="إغلاق"
               >
                 <XIcon className="w-5 h-5" />
               </button>
 
               <div className="flex items-center gap-4 mb-4">
-                <div className="w-16 h-16 rounded-xl bg-[#F7F8FA] flex items-center justify-center shrink-0">
+                <div className="w-16 h-16 rounded-2xl bg-[#08090D] flex items-center justify-center shrink-0 border border-[#1E2433]">
                   {selectedProduct.illustration}
                 </div>
                 <div>
-                  <Badge variant="cobalt" size="sm">
+                  <Badge variant="teal" size="sm">
                     {selectedProduct.category}
                   </Badge>
-                  <h3 className="text-lg font-bold text-[#0B0D12] mt-1">
+                  <h3 className="text-lg font-bold text-[#0F172A] mt-1">
                     {selectedProduct.name}
                   </h3>
                 </div>
               </div>
 
-              <p className="text-sm text-[#4E5666] leading-relaxed mb-4">
+              <p className="text-sm text-[#475569] leading-relaxed mb-4">
                 {selectedProduct.description}
               </p>
 
               {/* Marketing Angle Banner */}
-              <div className="p-3 rounded-xl bg-[#EEF2FE] border border-[#2B54E8]/20 text-xs text-[#2B54E8] mb-5 leading-relaxed">
+              <div className="p-3.5 rounded-2xl bg-[#CCFBF1]/40 border border-[#0D9488]/30 text-xs text-[#0F766E] mb-5 leading-relaxed">
                 <strong>💡 نصيحة تسويقية:</strong> {selectedProduct.marketingTip}
               </div>
 
-              <div className="grid grid-cols-2 gap-3 p-4 bg-[#F7F8FA] rounded-xl border border-[#E2E5EC] mb-5 text-center">
+              <div className="grid grid-cols-2 gap-3 p-4 bg-[#F8F9FB] rounded-2xl border border-[#E2E6EE] mb-5 text-center">
                 <div>
-                  <div className="text-xs text-[#8A94A6]">سعر البيع المقترح</div>
-                  <div className="text-base font-bold font-mono text-[#0B0D12] mt-0.5">
+                  <div className="text-xs text-[#94A3B8]">سعر البيع المقترح</div>
+                  <div className="text-base font-bold font-mono text-[#0F172A] mt-0.5">
                     {selectedProduct.suggestedPrice} ج.م
                   </div>
                 </div>
-                <div className="bg-[#FEF3C7] rounded-lg p-1.5 border border-[#F59E0B]/30">
-                  <div className="text-xs text-[#B45309] font-bold">عمولتك لكل أوردر</div>
+                <div className="bg-[#FEF3C7] rounded-xl p-2 border border-[#F59E0B]/30">
+                  <div className="text-xs text-[#B45309] font-bold">عمولتك الصافية لكل أوردر</div>
                   <div className="text-lg font-black font-mono text-[#B45309] mt-0.5">
                     +{selectedProduct.commission} ج.م
                   </div>
@@ -273,34 +273,34 @@ export function Products() {
               </div>
 
               <div className="mb-6">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-[#0B0D12] mb-2.5">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] mb-2.5">
                   المواصفات والضمانات:
                 </h4>
                 <div className="space-y-1.5">
                   {selectedProduct.features.map((feat, i) => (
                     <div
                       key={i}
-                      className="flex items-center gap-2 text-xs text-[#4E5666] bg-[#F7F8FA] p-2 rounded-lg border border-[#E2E5EC]/80"
+                      className="flex items-center gap-2 text-xs text-[#475569] bg-[#F8F9FB] p-2.5 rounded-xl border border-[#E2E6EE]"
                     >
-                      <CheckIcon className="w-3.5 h-3.5 text-[#047857] shrink-0" />
+                      <CheckIcon className="w-3.5 h-3.5 text-[#0D9488] shrink-0" />
                       <span>{feat}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="flex items-center justify-between pt-4 border-t border-[#E2E5EC]">
-                <div className="flex items-center gap-2 text-xs text-[#4E5666]">
-                  <TruckIcon className="w-4 h-4 text-[#2B54E8]" />
-                  <span>شحن لكل المحافظات</span>
+              <div className="flex items-center justify-between pt-4 border-t border-[#E2E6EE]">
+                <div className="flex items-center gap-2 text-xs text-[#475569]">
+                  <TruckIcon className="w-4 h-4 text-[#0D9488]" />
+                  <span>شحن لكل المحافظات خلال 24-48 ساعة</span>
                 </div>
                 <Button
-                  variant="cobalt"
+                  variant="teal"
                   size="md"
                   onClick={() => setSelectedProduct(null)}
                   className="font-bold text-xs"
                 >
-                  ابدأ التسويق الآن
+                  ابدأ البيع مجانًا
                 </Button>
               </div>
             </div>

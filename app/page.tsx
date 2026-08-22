@@ -4,9 +4,9 @@ import { TrustStrip } from "@/components/landing/TrustStrip";
 import { ProblemSolution } from "@/components/landing/ProblemSolution";
 import { Products } from "@/components/landing/Products";
 import { ProfitCalculator } from "@/components/landing/ProfitCalculator";
+import { ControlCenter } from "@/components/landing/ControlCenter";
 import { OrderJourney } from "@/components/landing/OrderJourney";
 import { Operations } from "@/components/landing/Operations";
-import { ControlCenter } from "@/components/landing/ControlCenter";
 import { Integrations } from "@/components/landing/Integrations";
 import { Wallet } from "@/components/landing/Wallet";
 import { SocialProof } from "@/components/landing/SocialProof";
@@ -17,50 +17,32 @@ import { MobileStickyBar } from "@/components/landing/MobileStickyBar";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#090A0D] text-[#111318] flex flex-col font-sans selection:bg-[#315CF5]/20 selection:text-[#315CF5]">
-      {/* Sticky Header */}
+    <main className="min-h-screen bg-[#08090D] text-[#F1F5F9] flex flex-col font-sans selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
+      {/* Sticky Header + Live Pulse Ticker */}
       <Header />
 
-      {/* 1. Hero Section (Dark) */}
+      {/* ZONE A: The Command Deck (Dark) */}
       <Hero />
 
-      {/* 2. Trust Strip (Light) */}
+      {/* ZONE B: Transformation & Marketplace (Light) */}
       <TrustStrip />
-
-      {/* 3. Problem / Solution (Light) */}
       <ProblemSolution />
-
-      {/* 4. Products Showcase (Light) */}
       <Products />
 
-      {/* 5. Profit Calculator (Dark) */}
+      {/* ZONE C: The Financial Engine & Live Desk (Dark) */}
       <ProfitCalculator />
-
-      {/* 6. Order Journey (Light) */}
-      <OrderJourney />
-
-      {/* 7. Operations & Capabilities (Light) */}
-      <Operations />
-
-      {/* 8. Control Center Showcase (Dark) */}
       <ControlCenter />
 
-      {/* 9. Integrations (Light) */}
+      {/* ZONE D: Execution Logistics & Financial Proof (Light) */}
+      <OrderJourney />
+      <Operations />
       <Integrations />
-
-      {/* 10. Financials & Wallet (Light) */}
       <Wallet />
-
-      {/* 11. Social Proof (Light / Dark Mix) */}
       <SocialProof />
-
-      {/* 12. FAQ (Light) */}
       <FAQ />
 
-      {/* 13. Final CTA (Cobalt) */}
+      {/* ZONE E: The Close (Dark / Teal) */}
       <FinalCTA />
-
-      {/* 14. Footer (Dark) */}
       <Footer />
 
       {/* Mobile Floating Action Bar */}
