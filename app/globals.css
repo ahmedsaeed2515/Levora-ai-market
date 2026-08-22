@@ -1,4 +1,6 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --black: #111318;
@@ -33,14 +35,6 @@
   
   --accent-emerald: #10B981;
   --accent-emerald-soft: #ECFDF5;
-}
-
-@theme inline {
-  --font-sans: var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
-  --color-brand-black: var(--black);
-  --color-brand-deep: var(--black-deep);
-  --color-brand-cobalt: var(--cobalt);
-  --color-brand-gold: var(--accent-gold);
 }
 
 body {
