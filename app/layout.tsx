@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans_Arabic } from "next/font/google";
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import "./globals.css";
 
 const ibmPlexArabic = IBM_Plex_Sans_Arabic({
@@ -53,9 +54,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ar" dir="rtl" className={ibmPlexArabic.variable}>
-      <body className="min-h-screen bg-[#08090E] text-[#F8FAFC] antialiased selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
-        {children}
+    <html lang="ar" dir="rtl" className={`dark ${ibmPlexArabic.variable}`} suppressHydrationWarning>
+      <body className="min-h-screen bg-[#F8FAFC] text-[#0F172A] dark:bg-[#08090E] dark:text-[#F8FAFC] antialiased selection:bg-[#0D9488]/30 selection:text-[#CCFBF1] transition-colors duration-200">
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

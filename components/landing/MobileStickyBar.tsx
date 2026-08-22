@@ -9,6 +9,7 @@ export function MobileStickyBar() {
 
   useEffect(() => {
     const handleScroll = () => {
+      // Show sticky bar only after scrolling down 400px
       if (window.scrollY > 400) {
         setVisible(true);
       } else {
@@ -23,28 +24,32 @@ export function MobileStickyBar() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-[#08090E]/95 backdrop-blur-lg border-t border-[#1E2638] p-3 px-4 shadow-2xl transition-all duration-300">
-      <div className="flex items-center justify-between gap-3">
-        <div>
-          <div className="flex items-center gap-1.5 text-xs font-bold text-white">
-            <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
-            <span>ابدأ البيع بالعمولة في مصر</span>
+    <aside
+      aria-label="شريط الإجراءات السريعة"
+      className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 dark:bg-[#08090E]/95 border-t border-[#E2E8F0] dark:border-[#1E2638] p-3 backdrop-blur-xl transition-all duration-300 shadow-2xl"
+    >
+      <div className="flex items-center justify-between gap-3 max-w-md mx-auto">
+        <div className="text-right">
+          <div className="text-xs font-bold text-[#0F172A] dark:text-white">
+            ابدأ التسويق بدون رأس مال
           </div>
-          <div className="text-[10px] text-[#94A3B8]">تسجيل مجاني 100% وبدون مخزون</div>
+          <div className="text-[10px] text-[#059669] dark:text-[#10B981] font-bold">
+            سحب أسبوعي عبر InstaPay
+          </div>
         </div>
 
         <a href="#calculator" className="shrink-0">
           <Button
             variant="teal"
             size="sm"
-            className="!py-2 !px-4 font-bold text-xs shadow-md shadow-[#0D9488]/30"
+            className="!py-2 !px-4 !text-xs font-bold shadow-md shadow-[#0D9488]/20"
             icon={<ArrowLeftIcon className="w-3.5 h-3.5" />}
             iconPosition="left"
           >
-            ابدأ البيع مجانًا
+            سجل مجاناً
           </Button>
         </a>
       </div>
-    </div>
+    </aside>
   );
 }

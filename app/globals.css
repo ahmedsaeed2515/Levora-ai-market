@@ -3,53 +3,60 @@
 @tailwind utilities;
 
 :root {
-  /* Obsidian Ledger Palette */
-  --bg-dark: #08090E;
-  --bg-dark-surface: #0E121B;
-  --bg-dark-card: #141926;
-  --bg-dark-elevated: #1B2232;
+  /* Default Light Mode Palette */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-card: #F1F5F9;
+  --bg-elevated: #E2E8F0;
 
-  /* Architectural Light Palette */
-  --bg-light: #F8FAFC;
-  --bg-light-surface: #FFFFFF;
-  --bg-light-subtle: #F1F5F9;
+  /* Typography */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
 
-  /* Precision Brand Accents */
+  /* Borders */
+  --border-subtle: #E2E8F0;
+  --border-medium: #CBD5E1;
+
+  /* Brand Accents */
   --teal-primary: #0D9488;
   --teal-hover: #0F766E;
   --teal-soft: #CCFBF1;
-  --teal-border: rgba(13, 148, 136, 0.25);
-
-  --gold-primary: #F59E0B;
-  --gold-dark: #D97706;
+  --gold-primary: #D97706;
   --gold-soft: #FEF3C7;
-  --gold-border: rgba(245, 158, 11, 0.25);
-
-  --emerald-primary: #10B981;
-  --emerald-dark: #059669;
+  --emerald-primary: #059669;
   --emerald-soft: #ECFDF5;
+}
 
-  /* High-Contrast WCAG 2.1 AA Typography */
-  --text-dark-primary: #F8FAFC;
-  --text-dark-secondary: #94A3B8;
-  --text-dark-muted: #64748B;
+.dark {
+  /* Obsidian Ledger Dark Mode Palette */
+  --bg-page: #08090E;
+  --bg-surface: #0E121B;
+  --bg-card: #141926;
+  --bg-elevated: #1B2232;
 
-  --text-light-primary: #0F172A;
-  --text-light-secondary: #475569;
-  --text-light-muted: #64748B;
+  /* Typography */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
 
-  /* Hairline Borders */
-  --border-dark: #1E2638;
-  --border-dark-subtle: #161D2B;
-  --border-light: #E2E8F0;
-  --border-light-subtle: #EDF2F7;
+  /* Borders */
+  --border-subtle: #1E2638;
+  --border-medium: #2A364F;
+
+  /* Brand Accents */
+  --teal-primary: #0D9488;
+  --teal-hover: #14B8A6;
+  --teal-soft: #CCFBF1;
+  --gold-primary: #F59E0B;
+  --gold-soft: #FEF3C7;
+  --emerald-primary: #10B981;
+  --emerald-soft: #ECFDF5;
 }
 
 body {
   font-family: var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
   overflow-x: hidden;
-  background-color: var(--bg-dark);
-  color: var(--text-dark-primary);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -66,38 +73,32 @@ body {
   background-size: 32px 32px;
 }
 
-.bg-grid-light-subtle {
+.dark .bg-grid-minimal {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}
+
+.light .bg-grid-minimal {
   background-image: linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
                     linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
-  background-size: 32px 32px;
 }
 
 /* Premium Translucent Glassmorphism Systems */
-.glass-panel-dark {
-  background: rgba(14, 18, 27, 0.72);
+.glass-panel {
   backdrop-filter: blur(20px) saturate(190%);
   -webkit-backdrop-filter: blur(20px) saturate(190%);
+}
+
+.dark .glass-panel {
+  background: rgba(14, 18, 27, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.12), 0 20px 40px -15px rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.1), 0 20px 40px -15px rgba(0, 0, 0, 0.6);
 }
 
-.glass-panel-light {
-  background: rgba(255, 255, 255, 0.82);
-  backdrop-filter: blur(20px) saturate(190%);
-  -webkit-backdrop-filter: blur(20px) saturate(190%);
-  border: 1px solid rgba(226, 232, 240, 0.85);
-  box-shadow: inset 0 1px 2px 0 rgba(255, 255, 255, 0.95), 0 12px 28px -6px rgba(15, 23, 42, 0.06);
-}
-
-.glass-card-interactive {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.glass-card-interactive:hover {
-  background: rgba(20, 25, 38, 0.88);
-  border-color: rgba(13, 148, 136, 0.45);
-  box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.16), 0 25px 50px -12px rgba(13, 148, 136, 0.18);
-  transform: translateY(-2px);
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: inset 0 1px 2px 0 rgba(255, 255, 255, 0.95), 0 12px 28px -6px rgba(15, 23, 42, 0.05);
 }
 
 /* Custom Themed Scrollbar */
@@ -106,13 +107,21 @@ body {
   height: 7px;
 }
 
-::-webkit-scrollbar-track {
+.dark ::-webkit-scrollbar-track {
   background: #08090E;
+}
+
+.light ::-webkit-scrollbar-track {
+  background: #F8FAFC;
 }
 
 ::-webkit-scrollbar-thumb {
   background: #1E2638;
   border-radius: 4px;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -127,33 +136,4 @@ html {
 /* Range input styling for financial simulator */
 input[type="range"] {
   accent-color: #0D9488;
-}
-
-/* Subtle marquee animation for live pulse ticker */
-@keyframes marquee {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marquee 38s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-marquee {
-    animation: none;
-  }
-  html {
-    scroll-behavior: auto;
-  }
 }

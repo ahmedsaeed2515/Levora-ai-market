@@ -45,17 +45,17 @@ export function FAQ() {
   };
 
   return (
-    <section id="faq" className="py-24 md:py-32 bg-[#F8FAFC] relative border-b border-[#E2E8F0]">
+    <section id="faq" className="py-24 md:py-32 bg-white dark:bg-[#08090E] relative border-b border-[#E2E8F0] dark:border-[#1E2638] transition-colors duration-300">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Badge variant="teal" size="md" className="mb-4">
             كل ما يهمك معرفته
           </Badge>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0F172A] tracking-tight leading-tight mb-5">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0F172A] dark:text-white tracking-tight leading-tight mb-5">
             الأسئلة الأكثر شيوعاً.
           </h2>
-          <p className="text-base sm:text-lg text-[#475569] leading-relaxed">
+          <p className="text-base sm:text-lg text-[#475569] dark:text-[#94A3B8] leading-relaxed">
             إجابات واضحة ومباشرة على كل الأسئلة التي قد تراودك حول آلية العمل، الأرباح، والتشغيل.
           </p>
         </div>
@@ -67,24 +67,24 @@ export function FAQ() {
             return (
               <div
                 key={idx}
-                className="rounded-2xl bg-white border border-[#E2E8F0] overflow-hidden transition-all duration-200 shadow-xs"
+                className="rounded-2xl bg-[#F8FAFC] dark:bg-[#0E121B] border border-[#E2E8F0] dark:border-white/[0.08] overflow-hidden transition-all duration-200 shadow-xs"
               >
                 <button
                   type="button"
                   onClick={() => toggleFAQ(idx)}
-                  className="w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-5 sm:p-6 text-right flex items-center justify-between gap-4 hover:bg-[#F1F5F9] dark:hover:bg-[#141926] transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="text-[11px] font-bold text-[#0F766E] bg-[#CCFBF1] px-2.5 py-0.5 rounded-md border border-[#0D9488]/20 shrink-0">
+                    <span className="text-[11px] font-bold text-[#0F766E] dark:text-[#5EEAD4] bg-[#CCFBF1] dark:bg-[#0D9488]/15 px-2.5 py-0.5 rounded-md border border-[#0D9488]/20 shrink-0">
                       {faq.tag}
                     </span>
-                    <span className="text-base sm:text-lg font-bold text-[#0F172A] leading-snug">
+                    <span className="text-base sm:text-lg font-bold text-[#0F172A] dark:text-white leading-snug">
                       {faq.q}
                     </span>
                   </div>
                   <div
-                    className={`w-8 h-8 rounded-full bg-[#CCFBF1]/60 text-[#0D9488] flex items-center justify-center shrink-0 transition-transform duration-200 ${
-                      isOpen ? "rotate-180 bg-[#0D9488] text-white" : ""
+                    className={`w-8 h-8 rounded-full bg-[#CCFBF1]/60 dark:bg-[#141926] text-[#0D9488] dark:text-[#5EEAD4] flex items-center justify-center shrink-0 transition-transform duration-200 ${
+                      isOpen ? "rotate-180 bg-[#0D9488] text-white dark:bg-[#0D9488]" : ""
                     }`}
                   >
                     <ChevronDownIcon className="w-4 h-4" />
@@ -92,7 +92,7 @@ export function FAQ() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-6 pt-2 text-sm sm:text-base text-[#475569] leading-relaxed border-t border-[#E2E8F0] bg-[#F8FAFC]/50">
+                  <div className="px-5 sm:px-6 pb-6 pt-2 text-sm sm:text-base text-[#475569] dark:text-[#94A3B8] leading-relaxed border-t border-[#E2E8F0] dark:border-white/[0.08] bg-white/60 dark:bg-[#08090E]/60">
                     {faq.a}
                   </div>
                 )}

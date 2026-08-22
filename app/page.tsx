@@ -17,35 +17,51 @@ import { MobileStickyBar } from "@/components/landing/MobileStickyBar";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#08090E] text-[#F8FAFC] flex flex-col font-sans selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
-      {/* Sticky Header + Live Pulse Ticker */}
+    <main className="min-h-screen bg-[#F8FAFC] text-[#0F172A] dark:bg-[#08090E] dark:text-[#F8FAFC] flex flex-col font-sans selection:bg-[#0D9488]/30 selection:text-[#CCFBF1] transition-colors duration-200">
+      {/* Clean Header with Bespoke Logo, Spacing, and Dark/Light Mode Switcher */}
       <Header />
 
-      {/* ZONE A: The Command Deck (Dark) */}
+      {/* Hero Section with Unified Theme & Live Stepper */}
       <Hero />
 
-      {/* ZONE B: Transformation & Marketplace (Light) */}
+      {/* Trust Strip */}
       <TrustStrip />
+
+      {/* Operational Comparison Engine */}
       <ProblemSolution />
+
+      {/* Products Studio with Real Photography & High-Contrast Buttons */}
       <Products />
 
-      {/* ZONE C: The Financial Engine & Live Desk (Dark) */}
+      {/* Financial Simulator */}
       <ProfitCalculator />
+
+      {/* Control Center Telemetry */}
       <ControlCenter />
 
-      {/* ZONE D: Execution Logistics & Financial Proof (Light) */}
+      {/* Order Execution Pipeline */}
       <OrderJourney />
+
+      {/* Operations & Capabilities */}
       <Operations />
+
+      {/* Platform Connectors */}
       <Integrations />
+
+      {/* Financial Transparency & Wallet */}
       <Wallet />
+
+      {/* Social Proof */}
       <SocialProof />
+
+      {/* Frequently Asked Questions */}
       <FAQ />
 
-      {/* ZONE E: The Close (Dark / Teal) */}
+      {/* Final Conversion CTA & Footer */}
       <FinalCTA />
       <Footer />
 
-      {/* Mobile Floating Action Bar */}
+      {/* Mobile Sticky Bar */}
       <MobileStickyBar />
     </main>
   );

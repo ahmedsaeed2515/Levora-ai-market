@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: "class",
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -10,10 +11,10 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          dark: "#08090D",
-          surface: "#0F121A",
-          card: "#151923",
-          border: "#1E2433",
+          dark: "#08090E",
+          surface: "#0E121B",
+          card: "#141926",
+          border: "#1E2638",
           teal: {
             DEFAULT: "#0D9488",
             hover: "#0F766E",
