@@ -65,7 +65,7 @@ export function OrderJourney() {
   ];
 
   return (
-    <section id="order-journey" className="py-24 md:py-32 bg-[#F8F9FB] relative border-b border-[#E2E6EE]">
+    <section id="order-journey" className="py-24 md:py-32 bg-[#F8FAFC] relative border-b border-[#E2E8F0]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
@@ -84,7 +84,7 @@ export function OrderJourney() {
         {/* Connected Visual Timeline */}
         <div className="relative">
           {/* Connecting Line (Desktop) */}
-          <div className="hidden lg:block absolute top-1/2 left-4 right-4 h-1 bg-gradient-to-r from-[#0D9488]/20 via-[#0D9488]/40 to-[#F59E0B]/60 -translate-y-6 z-0" />
+          <div className="hidden lg:block absolute top-1/2 left-4 right-4 h-0.5 bg-[#CBD5E1] -translate-y-6 z-0" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-4 lg:gap-3 relative z-10">
             {steps.map((step, idx) => (
@@ -92,8 +92,8 @@ export function OrderJourney() {
                 key={idx}
                 className={`rounded-3xl p-5 flex flex-col justify-between transition-all duration-300 relative group ${
                   step.highlight
-                    ? "bg-[#08090D] text-white border-2 border-[#F59E0B]/70 shadow-2xl"
-                    : "bg-white border border-[#E2E6EE] hover:border-[#0D9488]/50 hover:shadow-lg"
+                    ? "bg-[#08090E] text-white border-2 border-[#F59E0B]/70 shadow-2xl"
+                    : "bg-white border border-[#E2E8F0] hover:border-[#0D9488]/50 hover:shadow-lg"
                 }`}
               >
                 <div>
@@ -109,7 +109,7 @@ export function OrderJourney() {
                     <div
                       className={`w-9 h-9 rounded-xl flex items-center justify-center ${
                         step.highlight
-                          ? "bg-[#151923] text-[#F59E0B] border border-[#F59E0B]/30"
+                          ? "bg-[#141926] text-[#F59E0B] border border-[#F59E0B]/30"
                           : "bg-[#CCFBF1]/50 text-[#0F766E] border border-[#0D9488]/20"
                       }`}
                     >
@@ -122,7 +122,7 @@ export function OrderJourney() {
                       className={`text-[10px] font-bold px-2 py-0.5 rounded-md ${
                         step.highlight
                           ? "bg-[#F59E0B]/20 text-[#FCD34D]"
-                          : "bg-[#F1F4F9] text-[#475569]"
+                          : "bg-[#F1F5F9] text-[#475569]"
                       }`}
                     >
                       {step.tag}
@@ -149,8 +149,8 @@ export function OrderJourney() {
                 <div
                   className={`mt-4 pt-3 text-[10px] font-semibold border-t flex items-center justify-between ${
                     step.highlight
-                      ? "border-[#1E2433] text-[#F59E0B]"
-                      : "border-[#E2E6EE] text-[#0D9488]"
+                      ? "border-[#1E2638] text-[#F59E0B]"
+                      : "border-[#E2E8F0] text-[#0D9488]"
                   }`}
                 >
                   <span>مرحلة {idx + 1} من 7</span>

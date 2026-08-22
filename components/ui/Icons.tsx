@@ -201,20 +201,38 @@ export function WebhookIcon({ className = "w-6 h-6" }: { className?: string }) {
   );
 }
 
-/* High-End Vector Product Illustrations */
+/* Translucent Frosted Glass Product Studio Mockups */
 export function HeadphonesIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
-      <circle cx="60" cy="60" r="44" fill="#151923" />
+      <defs>
+        <radialGradient id="glassGrad1" cx="50%" cy="30%" r="60%">
+          <stop offset="0%" stopColor="#253248" stopOpacity="0.8" />
+          <stop offset="100%" stopColor="#0B0E17" stopOpacity="0.95" />
+        </radialGradient>
+        <linearGradient id="specularTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#5EEAD4" />
+          <stop offset="100%" stopColor="#0D9488" />
+        </linearGradient>
+      </defs>
+      {/* Translucent Glass Pedestal */}
+      <ellipse cx="60" cy="98" rx="44" ry="12" fill="url(#glassGrad1)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+      <ellipse cx="60" cy="96" rx="38" ry="8" fill="rgba(13,148,136,0.15)" />
+      
+      {/* Main Studio Frame */}
+      <circle cx="60" cy="58" r="46" fill="url(#glassGrad1)" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" />
+      <circle cx="60" cy="58" r="38" fill="#111624" />
+      
+      {/* Headband with specular highlight */}
       <path
-        d="M36 62C36 48.7452 46.7452 38 60 38C73.2548 38 84 48.7452 84 62V72C84 75.3137 81.3137 78 78 78H76C73.7909 78 72 76.2091 72 74V62C72 59.7909 73.7909 58 76 58H80V62C80 50.9543 71.0457 42 60 42C48.9543 42 40 50.9543 40 62V58H44C46.2091 58 48 59.7909 48 62V74C48 76.2091 46.2091 78 44 78H42C38.6863 78 36 75.3137 36 72V62Z"
-        fill="#F1F5F9"
+        d="M36 60C36 46.7452 46.7452 36 60 36C73.2548 36 84 46.7452 84 60V70C84 73.3137 81.3137 76 78 76H76C73.7909 76 72 74.2091 72 72V60C72 57.7909 73.7909 56 76 56H80V60C80 48.9543 71.0457 40 60 40C48.9543 40 40 48.9543 40 60V56H44C46.2091 56 48 57.7909 48 60V72C48 74.2091 46.2091 76 44 76H42C38.6863 76 36 73.3137 36 70V60Z"
+        fill="#F8FAFC"
       />
-      <rect x="34" y="58" width="12" height="20" rx="4" fill="#0D9488" />
-      <rect x="74" y="58" width="12" height="20" rx="4" fill="#0D9488" />
-      <circle cx="40" cy="68" r="2.5" fill="#CCFBF1" />
-      <circle cx="80" cy="68" r="2.5" fill="#CCFBF1" />
+      {/* Illuminated Precision Drivers */}
+      <rect x="33" y="56" width="13" height="22" rx="5" fill="url(#specularTeal)" stroke="#CCFBF1" strokeWidth="0.8" />
+      <rect x="74" y="56" width="13" height="22" rx="5" fill="url(#specularTeal)" stroke="#CCFBF1" strokeWidth="0.8" />
+      <circle cx="39.5" cy="67" r="3" fill="#FFFFFF" />
+      <circle cx="80.5" cy="67" r="3" fill="#FFFFFF" />
     </svg>
   );
 }
@@ -222,14 +240,26 @@ export function HeadphonesIllustration({ className = "w-24 h-24" }: { className?
 export function WatchIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
-      <circle cx="60" cy="60" r="44" fill="#151923" />
-      <rect x="50" y="24" width="20" height="18" rx="4" fill="#0D9488" />
-      <rect x="50" y="78" width="20" height="18" rx="4" fill="#0D9488" />
-      <rect x="41" y="38" width="38" height="44" rx="10" fill="#08090D" stroke="#334155" strokeWidth="2" />
-      <rect x="45" y="42" width="30" height="36" rx="6" fill="#151923" />
-      <circle cx="60" cy="60" r="11" stroke="#F59E0B" strokeWidth="2" strokeDasharray="4 2" />
-      <text x="60" y="63" fontSize="8" fontWeight="bold" fill="#F1F5F9" textAnchor="middle" fontFamily="monospace">10:45</text>
+      <defs>
+        <radialGradient id="glassGrad2" cx="50%" cy="30%" r="60%">
+          <stop offset="0%" stopColor="#253248" stopOpacity="0.8" />
+          <stop offset="100%" stopColor="#0B0E17" stopOpacity="0.95" />
+        </radialGradient>
+      </defs>
+      {/* Translucent Glass Pedestal */}
+      <ellipse cx="60" cy="98" rx="44" ry="12" fill="url(#glassGrad2)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+      <circle cx="60" cy="58" r="46" fill="url(#glassGrad2)" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" />
+      
+      {/* Straps */}
+      <rect x="50" y="20" width="20" height="20" rx="4" fill="#0D9488" />
+      <rect x="50" y="76" width="20" height="20" rx="4" fill="#0D9488" />
+      
+      {/* Titanium Body & Sapphire Screen */}
+      <rect x="40" y="36" width="40" height="46" rx="12" fill="#08090E" stroke="#475569" strokeWidth="2" />
+      <rect x="44" y="40" width="32" height="38" rx="8" fill="#141926" />
+      <circle cx="60" cy="59" r="12" stroke="#F59E0B" strokeWidth="2" strokeDasharray="4 2" />
+      <text x="60" y="62" fontSize="9" fontWeight="bold" fill="#F8FAFC" textAnchor="middle" fontFamily="monospace">10:45</text>
+      <circle cx="70" cy="46" r="2" fill="#10B981" />
     </svg>
   );
 }
@@ -237,13 +267,21 @@ export function WatchIllustration({ className = "w-24 h-24" }: { className?: str
 export function FoodProcessorIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
-      <circle cx="60" cy="60" r="44" fill="#151923" />
-      <rect x="45" y="30" width="30" height="10" rx="3" fill="#F1F5F9" />
-      <path d="M40 40H80L74 78H46L40 40Z" fill="#334155" stroke="#64748B" strokeWidth="2" />
+      <defs>
+        <radialGradient id="glassGrad3" cx="50%" cy="30%" r="60%">
+          <stop offset="0%" stopColor="#253248" stopOpacity="0.8" />
+          <stop offset="100%" stopColor="#0B0E17" stopOpacity="0.95" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="60" cy="98" rx="44" ry="12" fill="url(#glassGrad3)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+      <circle cx="60" cy="58" r="46" fill="url(#glassGrad3)" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" />
+      
+      {/* Motor & Stainless Steel Bowl */}
+      <rect x="45" y="26" width="30" height="12" rx="4" fill="#F8FAFC" />
+      <path d="M39 38H81L75 78H45L39 38Z" fill="#1E293B" stroke="#64748B" strokeWidth="2" />
       <rect x="42" y="78" width="36" height="14" rx="4" fill="#0D9488" />
       <circle cx="60" cy="85" r="3" fill="#CCFBF1" />
-      <path d="M54 54L66 64M66 54L54 64" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M54 53L66 63M66 53L54 63" stroke="#10B981" strokeWidth="2.5" strokeLinecap="round" />
     </svg>
   );
 }
@@ -251,14 +289,22 @@ export function FoodProcessorIllustration({ className = "w-24 h-24" }: { classNa
 export function StylerIllustration({ className = "w-24 h-24" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 120 120" fill="none">
-      <circle cx="60" cy="60" r="52" fill="#0F121A" stroke="#1E2433" strokeWidth="1.5" />
-      <circle cx="60" cy="60" r="44" fill="#151923" />
-      <rect x="54" y="48" width="12" height="46" rx="5" fill="#08090D" stroke="#334155" strokeWidth="1.5" />
-      <rect x="52" y="26" width="16" height="24" rx="6" fill="#F59E0B" />
-      <circle cx="60" cy="62" r="2.5" fill="#0D9488" />
-      <line x1="56" y1="31" x2="64" y2="31" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="56" y1="36" x2="64" y2="36" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="56" y1="41" x2="64" y2="41" stroke="#08090D" strokeWidth="1.5" strokeLinecap="round" />
+      <defs>
+        <radialGradient id="glassGrad4" cx="50%" cy="30%" r="60%">
+          <stop offset="0%" stopColor="#253248" stopOpacity="0.8" />
+          <stop offset="100%" stopColor="#0B0E17" stopOpacity="0.95" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="60" cy="98" rx="44" ry="12" fill="url(#glassGrad4)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+      <circle cx="60" cy="58" r="46" fill="url(#glassGrad4)" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" />
+      
+      {/* 5-in-1 Styler wand */}
+      <rect x="54" y="46" width="12" height="48" rx="6" fill="#08090E" stroke="#475569" strokeWidth="1.5" />
+      <rect x="51" y="24" width="18" height="24" rx="6" fill="#F59E0B" />
+      <circle cx="60" cy="62" r="3" fill="#0D9488" />
+      <line x1="55" y1="30" x2="65" y2="30" stroke="#08090E" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="55" y1="35" x2="65" y2="35" stroke="#08090E" strokeWidth="1.5" strokeLinecap="round" />
+      <line x1="55" y1="40" x2="65" y2="40" stroke="#08090E" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
   );
 }

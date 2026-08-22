@@ -23,7 +23,7 @@ export function MobileStickyBar() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-[#08090D]/95 backdrop-blur-lg border-t border-[#1E2433] p-3 px-4 shadow-2xl transition-all duration-300">
+    <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-[#08090E]/95 backdrop-blur-lg border-t border-[#1E2638] p-3 px-4 shadow-2xl transition-all duration-300">
       <div className="flex items-center justify-between gap-3">
         <div>
           <div className="flex items-center gap-1.5 text-xs font-bold text-white">
@@ -33,7 +33,7 @@ export function MobileStickyBar() {
           <div className="text-[10px] text-[#94A3B8]">تسجيل مجاني 100% وبدون مخزون</div>
         </div>
 
-        <a href="#hero" className="shrink-0">
+        <a href="#calculator" className="shrink-0">
           <Button
             variant="teal"
             size="sm"

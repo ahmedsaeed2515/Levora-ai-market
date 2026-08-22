@@ -21,7 +21,7 @@ export function TrustStrip() {
     },
     {
       icon: <PhoneCallIcon className="w-5 h-5 text-[#0D9488]" />,
-      title: "تأكيد كول سنتر 91%",
+      title: "تأكيد كول سنتر 91.4%",
       subtitle: "مكالمات ورسائل واتساب",
     },
     {
@@ -37,9 +37,9 @@ export function TrustStrip() {
   ];
 
   return (
-    <section className="bg-[#FFFFFF] border-b border-[#E2E6EE] py-7 relative z-20">
+    <section className="bg-[#FFFFFF] border-b border-[#E2E8F0] py-7 relative z-20">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-4 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-[#E2E6EE]">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-4 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-[#E2E8F0]">
           {trustPoints.map((item, idx) => (
             <div
               key={idx}

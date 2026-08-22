@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import { Badge } from "@/components/ui/Badge";
 import {
   ShopifyIcon,
@@ -11,56 +13,77 @@ import {
 } from "@/components/ui/Icons";
 
 export function Integrations() {
+  const [activeTab, setActiveTab] = useState<"platforms" | "code">("platforms");
+
   const integrations = [
     {
-      name: "Shopify",
+      name: "Shopify Store Sync",
       category: "متاجر إلكترونية",
-      desc: "مزامنة المنتجات وتحديث المخزون وسحب الطلبات تلقائيًا إلى منظومة Levora.",
+      desc: "مزامنة تلقائية للمنتجات وتحديث المخزون وسحب الطلبات في أقل من ثانيتين لمنظومة Levora.",
       icon: <ShopifyIcon className="w-7 h-7 text-[#0D9488]" />,
-      badge: "تكامل سلس",
+      badge: "تكامل بضغطة زر",
     },
     {
-      name: "WooCommerce",
+      name: "WooCommerce & WordPress",
       category: "متاجر إلكترونية",
-      desc: "ربط فوري عبر إضافة ووكومرس لنقل الأوردرات ومعالجة الشحن آليًا.",
+      desc: "إضافة رسمية لنقل الأوردرات فورياً وتحديث حالات الشحن والتحصيل في متجرك آلياً.",
       icon: <GlobeIcon className="w-7 h-7 text-[#0D9488]" />,
-      badge: "ربط فوري",
+      badge: "ربط فوري 1-Click",
     },
     {
-      name: "Meta Ads (Facebook & IG)",
+      name: "Meta Ads CAPI & Pixel",
       category: "إعلانات ومبيعات",
-      desc: "تتبع دقيق لأحداث الشراء (Purchase Events) لتحسين خوارزميات الاستهداف.",
+      desc: "تتبع دقيق لأحداث الشراء والتأكيد عبر Conversion API لتحسين كفاءة الاستهداف الإعلاني.",
       icon: <MetaIcon className="w-7 h-7 text-[#0D9488]" />,
-      badge: "Pixel دقيق",
+      badge: "CAPI Server-Side",
     },
     {
-      name: "TikTok Ads & Pixel",
+      name: "TikTok Events API",
       category: "إعلانات ومبيعات",
-      desc: "إرسال بيانات التحويل المباشرة لرفع كفاءة إعلانات الفيديو وتخفيض تكلفة الطلب.",
+      desc: "إرسال بيانات التحويل المباشرة لرفع أداء إعلانات الفيديو وتخفيض تكلفة الطلب CPA.",
       icon: <TikTokIcon className="w-7 h-7 text-[#0D9488]" />,
-      badge: "CAPI متقدم",
+      badge: "تكامل رسمي",
     },
     {
-      name: "Webhooks",
+      name: "Realtime Webhooks",
       category: "أتمتة مخصصة",
-      desc: "استقبل إشعارات فورية عند تغيير حالة أي طلب (تأكيد، شحن، تسليم، تحصيل).",
+      desc: "استقبل إشعارات فورية عبر JSON Webhooks عند أي تغيير في حالة الطلب أو إيداع الأرباح.",
       icon: <WebhookIcon className="w-7 h-7 text-[#0D9488]" />,
-      badge: "إشعارات فورية",
+      badge: "JSON Webhooks",
     },
     {
-      name: "REST API",
+      name: "REST API Developer Suite",
       category: "تطوير وأنظمة خاصة",
-      desc: "واجهة برمجة تطبيقات كاملة لربط أنظمتك الخاصة وحلولك المخصصة بمرونة تامة.",
+      desc: "واجهة برمجة تطبيقات كاملة لربط صفحات الهبوط الخاصة وأنظمة الـ CRM بمرونة مطلقة.",
       icon: <ZapIcon className="w-7 h-7 text-[#F59E0B]" />,
-      badge: "للمطورين",
+      badge: "OpenAPI 3.0",
     },
   ];
 
+  const codeSample = `{
+  "event": "order.delivered_and_collected",
+  "timestamp": "2026-08-22T21:15:00Z",
+  "data": {
+    "order_id": "LEV-1842",
+    "status": "DELIVERED",
+    "customer": { "governorate": "Cairo", "area": "Maadi" },
+    "financials": {
+      "item_price": 699.00,
+      "courier_cod_collected": 699.00,
+      "wholesale_cost": 420.00,
+      "shipping_fee": 65.00,
+      "net_affiliate_commission": 214.00,
+      "currency": "EGP",
+      "payout_status": "CREDITED_TO_WALLET"
+    }
+  }
+}`;
+
   return (
-    <section className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E6EE]">
+    <section id="integrations" className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E8F0]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-12">
           <Badge variant="teal" size="md" className="mb-4">
             الربط التقني والتكامل
           </Badge>
@@ -69,41 +92,91 @@ export function Integrations() {
           </h2>
           <p className="text-base sm:text-lg text-[#475569] leading-relaxed">
             سواء كنت تسوّق عبر متجرك المستقل، صفحات الهبوط المباشرة، أو الحملات الإعلانية الممولة،
-            نظامنا يتصل بسلاسة وبنقرة واحدة.
+            نظامنا يتصل بسلاسة وبنقرة واحدة بدون أي تعقيد برمجي.
           </p>
+
+          {/* Mode Switcher Tabs */}
+          <div className="inline-flex p-1 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] mt-6">
+            <button
+              type="button"
+              onClick={() => setActiveTab("platforms")}
+              className={`px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer ${
+                activeTab === "platforms"
+                  ? "bg-[#08090E] text-white shadow-sm"
+                  : "text-[#475569] hover:text-[#0F172A]"
+              }`}
+            >
+              المنصات والمتاجر الجاهزة
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("code")}
+              className={`px-4 py-2 text-xs font-bold rounded-xl transition-all cursor-pointer ${
+                activeTab === "code"
+                  ? "bg-[#08090E] text-white shadow-sm"
+                  : "text-[#475569] hover:text-[#0F172A]"
+              }`}
+            >
+              واجهة المطورين والـ Webhooks
+            </button>
+          </div>
         </div>
 
-        {/* Integration Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {integrations.map((item, idx) => (
-            <div
-              key={idx}
-              className="rounded-3xl bg-[#FFFFFF] border border-[#E2E6EE] p-6 hover:border-[#0D9488]/40 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="w-12 h-12 rounded-2xl bg-[#F8F9FB] border border-[#E2E6EE] flex items-center justify-center">
-                    {item.icon}
+        {/* Tab 1: Integration Cards Grid */}
+        {activeTab === "platforms" ? (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {integrations.map((item, idx) => (
+              <div
+                key={idx}
+                className="rounded-3xl bg-[#FFFFFF] border border-[#E2E8F0] p-6 sm:p-7 hover:border-[#0D9488]/40 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="w-12 h-12 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] flex items-center justify-center">
+                      {item.icon}
+                    </div>
+                    <span className="text-[11px] font-bold text-[#0F766E] bg-[#CCFBF1] px-2.5 py-1 rounded-lg border border-[#0D9488]/20">
+                      {item.badge}
+                    </span>
                   </div>
-                  <span className="text-[11px] font-bold text-[#0F766E] bg-[#CCFBF1]/60 px-2.5 py-1 rounded-lg border border-[#0D9488]/20">
-                    {item.badge}
-                  </span>
+
+                  <div className="text-xs text-[#64748B] font-semibold mb-1">{item.category}</div>
+                  <h3 className="text-lg font-bold text-[#0F172A] mb-2">{item.name}</h3>
+                  <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">
+                    {item.desc}
+                  </p>
                 </div>
 
-                <div className="text-xs text-[#94A3B8] font-semibold mb-1">{item.category}</div>
-                <h3 className="text-lg font-bold text-[#0F172A] mb-2">{item.name}</h3>
-                <p className="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">
-                  {item.desc}
-                </p>
+                <div className="pt-3 border-t border-[#E2E8F0] flex items-center gap-1.5 text-xs text-[#0D9488] font-semibold">
+                  <CheckIcon className="w-4 h-4" />
+                  <span>تفعيل فوري بضغطة زر واحدة</span>
+                </div>
               </div>
-
-              <div className="pt-3 border-t border-[#E2E6EE] flex items-center gap-1.5 text-xs text-[#0D9488] font-semibold">
-                <CheckIcon className="w-4 h-4" />
-                <span>جاهز للربط في ثوانٍ</span>
+            ))}
+          </div>
+        ) : (
+          /* Tab 2: Developer Webhook & API Explorer */
+          <div className="max-w-4xl mx-auto rounded-3xl bg-[#08090E] text-white border border-[#1E2638] p-6 sm:p-8 shadow-2xl">
+            <div className="flex items-center justify-between pb-4 border-b border-[#1E2638] mb-4">
+              <div className="flex items-center gap-2">
+                <div className="w-3 h-3 rounded-full bg-[#10B981]" />
+                <span className="text-xs font-mono font-bold text-white">WEBHOOK // payload preview</span>
               </div>
+              <span className="text-xs font-mono text-[#5EEAD4] bg-[#0D9488]/20 px-2.5 py-0.5 rounded border border-[#0D9488]/30">
+                HTTP POST 200 OK
+              </span>
             </div>
-          ))}
-        </div>
+
+            <div className="p-4 rounded-2xl bg-[#0E121B] border border-[#1E2638] overflow-x-auto text-xs font-mono text-[#CBD5E1] leading-relaxed">
+              <pre>{codeSample}</pre>
+            </div>
+
+            <div className="mt-4 pt-3 border-t border-[#1E2638] flex flex-wrap items-center justify-between text-xs text-[#94A3B8] gap-2">
+              <span>يدعم الربط مع كافة صفحات الهبوط وأنظمة الـ CRM الخارجية</span>
+              <span className="text-[#F59E0B] font-bold">توثيق برمجي كامل متاح للمسوقين</span>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

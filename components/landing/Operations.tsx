@@ -63,7 +63,7 @@ export function Operations() {
   ];
 
   return (
-    <section id="operations" className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E6EE]">
+    <section id="operations" className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E8F0]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
@@ -84,14 +84,14 @@ export function Operations() {
           {capabilities.map((cap) => (
             <div
               key={cap.id}
-              className="rounded-3xl bg-[#FFFFFF] border border-[#E2E6EE] p-6 sm:p-7 flex flex-col justify-between hover:border-[#0D9488]/50 hover:shadow-xl transition-all duration-300 group"
+              className="rounded-3xl bg-[#FFFFFF] border border-[#E2E8F0] p-6 sm:p-7 flex flex-col justify-between hover:border-[#0D9488]/50 hover:shadow-xl transition-all duration-300 group"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <div className="w-12 h-12 rounded-2xl bg-[#CCFBF1]/50 border border-[#0D9488]/20 flex items-center justify-center group-hover:scale-105 group-hover:bg-[#0D9488] transition-all duration-200">
                     <span className="group-hover:text-white transition-colors">{cap.icon}</span>
                   </div>
-                  <span className="text-[11px] font-mono font-bold text-[#64748B] bg-[#F8F9FB] px-2.5 py-1 rounded-lg border border-[#E2E6EE]">
+                  <span className="text-[11px] font-mono font-bold text-[#64748B] bg-[#F8FAFC] px-2.5 py-1 rounded-lg border border-[#E2E8F0]">
                     {cap.enTitle}
                   </span>
                 </div>
@@ -106,7 +106,7 @@ export function Operations() {
               </div>
 
               {/* Metrics bullet points */}
-              <div className="pt-4 border-t border-[#E2E6EE] space-y-2">
+              <div className="pt-4 border-t border-[#E2E8F0] space-y-2">
                 {cap.metrics.map((metric, i) => (
                   <div key={i} className="flex items-center gap-2 text-xs font-semibold text-[#0F172A]">
                     <CheckIcon className="w-3.5 h-3.5 text-[#0D9488] shrink-0" />

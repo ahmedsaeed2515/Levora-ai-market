@@ -1,15 +1,34 @@
 import React from "react";
 import { Badge } from "@/components/ui/Badge";
-import { StarIcon, CheckIcon } from "@/components/ui/Icons";
+import { StarIcon, CheckIcon, TrendingUpIcon } from "@/components/ui/Icons";
 
 export function SocialProof() {
+  const testimonials = [
+    {
+      name: "كريم م.",
+      role: "Media Buyer متخصص في إعلانات Meta و TikTok",
+      volume: "+650 طلب شهرياً",
+      quote:
+        "قبل Levora، كنت بقضي 70% من يومي في متابعة الكول سنتر ومشاكل شركات الشحن والمرتجعات. مع Levora، بقيت بركز 100% على الحملات، ومعدل التأكيد عندي وصل 92% وسرعة التحصيل في نفس الأسبوع عبر InstaPay.",
+      rating: 5,
+    },
+    {
+      name: "أحمد س.",
+      role: "صانع محتوى ومسوّق على منصات الفيديو",
+      volume: "+420 طلب شهرياً",
+      quote:
+        "الكتالوج فيه منتجات بتبيع نفسها، وتأكيد الكول سنتر خلال 15 دقيقة بيرفع معدل الاستلام جداً لأن العميل بيكون لسه فاكر الأوردر. أرباحي بتتحول بانتظام وبدون أي خصومات غير مفهومة.",
+      rating: 5,
+    },
+  ];
+
   return (
-    <section className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E6EE]">
+    <section className="py-24 md:py-32 bg-[#FFFFFF] relative border-b border-[#E2E8F0]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Badge variant="teal" size="md" className="mb-4">
-            تجربة المسوقين في مصر
+            تجارب المسوقين في مصر
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0F172A] tracking-tight leading-tight mb-5">
             مصممة للمسوّق اللي عايز يكبّر تجارته بدون وجع دماغ.
@@ -20,52 +39,70 @@ export function SocialProof() {
           </p>
         </div>
 
-        {/* Featured Testimonial Card */}
-        <div className="max-w-4xl mx-auto rounded-3xl bg-[#08090D] border border-[#1E2433] p-8 sm:p-12 text-white relative overflow-hidden shadow-2xl">
-          {/* Subtle ambient light */}
-          <div className="absolute top-0 right-0 w-72 h-72 bg-[#0D9488]/15 rounded-full blur-3xl pointer-events-none" />
-
-          <div className="relative z-10">
-            {/* Top Label */}
-            <div className="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-[#1E2433] mb-8">
-              <div className="flex items-center gap-1.5 text-[#F59E0B]">
-                {[...Array(5)].map((_, i) => (
-                  <StarIcon key={i} className="w-4 h-4 fill-current" />
-                ))}
-                <span className="text-xs font-bold text-white mr-2">تقييم ممتاز (5/5)</span>
-              </div>
-
-              <Badge variant="dark" size="sm" className="!text-[11px] !border-[#0D9488]/30 text-[#5EEAD4]">
-                تجربة مسوق موثقة
-              </Badge>
+        {/* Aggregate Stats Banner */}
+        <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 p-6 rounded-3xl bg-[#F8FAFC] border border-[#E2E8F0] text-center">
+          <div>
+            <div className="text-2xl sm:text-3xl font-black text-[#0F172A] font-mono tabular-nums">
+              +48,500
             </div>
-
-            {/* Testimonial Quote */}
-            <blockquote className="text-lg sm:text-2xl text-[#E2E8F0] font-normal leading-relaxed mb-8">
-              &ldquo;قبل Levora، كنت بقضي 70% من يومي في متابعة الكول سنتر ومشاكل شركات الشحن
-              والمرتجعات، وما كانش عندي وقت أعمل إعلانات جديدة أو أطور أفكار للمنتجات. مع
-              Levora، بقيت بركز 100% على الحملات، ومعدل التأكيد عندي وصل 92% وسرعة التحصيل في نفس
-              الأسبوع عبر InstaPay.&rdquo;
-            </blockquote>
-
-            {/* Author Profile Footer */}
-            <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-[#1E2433]">
-              <div className="flex items-center gap-3.5">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#0D9488] to-[#0F766E] flex items-center justify-center text-white font-bold text-lg shadow-md shadow-[#0D9488]/30">
-                  ك.م
-                </div>
-                <div>
-                  <h3 className="text-base font-bold text-white">كريم م.</h3>
-                  <p className="text-xs text-[#94A3B8]">مسوق إلكتروني متخصص في إعلانات Meta و TikTok</p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-2 bg-[#151923] px-3.5 py-2 rounded-xl border border-[#1E2433] text-xs text-[#10B981] font-semibold">
-                <CheckIcon className="w-4 h-4 text-[#10B981]" />
-                <span className="font-mono tabular-nums">+650 طلب شهرياً عبر المنصة</span>
-              </div>
-            </div>
+            <div className="text-xs text-[#64748B] mt-1 font-medium">طلب تم تسليمه شهرياً</div>
           </div>
+          <div>
+            <div className="text-2xl sm:text-3xl font-black text-[#0D9488] font-mono tabular-nums">
+              91.4%
+            </div>
+            <div className="text-xs text-[#64748B] mt-1 font-medium">معدل تأكيد الكول سنتر</div>
+          </div>
+          <div>
+            <div className="text-2xl sm:text-3xl font-black text-[#F59E0B] font-mono tabular-nums">
+              +12M
+            </div>
+            <div className="text-xs text-[#64748B] mt-1 font-medium">ج.م عمولات تم صرفها</div>
+          </div>
+          <div>
+            <div className="text-2xl sm:text-3xl font-black text-[#10B981] font-mono tabular-nums">
+              0 تأخير
+            </div>
+            <div className="text-xs text-[#64748B] mt-1 font-medium">في مواعيد السحب الأسبوعي</div>
+          </div>
+        </div>
+
+        {/* Testimonials Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          {testimonials.map((t, idx) => (
+            <div
+              key={idx}
+              className="rounded-3xl bg-[#08090E] border border-[#1E2638] p-7 sm:p-8 text-white relative overflow-hidden shadow-xl flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between pb-4 border-b border-[#1E2638] mb-5">
+                  <div className="flex items-center gap-1 text-[#F59E0B]">
+                    {[...Array(t.rating)].map((_, i) => (
+                      <StarIcon key={i} className="w-3.5 h-3.5 fill-current" />
+                    ))}
+                  </div>
+
+                  <span className="text-[11px] font-semibold text-[#5EEAD4] bg-[#0D9488]/15 px-2.5 py-0.5 rounded-full border border-[#0D9488]/30">
+                    {t.volume}
+                  </span>
+                </div>
+
+                <blockquote className="text-sm sm:text-base text-[#CBD5E1] font-normal leading-relaxed mb-6">
+                  &ldquo;{t.quote}&rdquo;
+                </blockquote>
+              </div>
+
+              <div className="pt-4 border-t border-[#1E2638] flex items-center justify-between">
+                <div>
+                  <h4 className="text-sm font-bold text-white">{t.name}</h4>
+                  <p className="text-xs text-[#94A3B8]">{t.role}</p>
+                </div>
+                <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0D9488] to-[#0F766E] flex items-center justify-center text-white font-bold text-xs shadow-md">
+                  {t.name[0]}
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -5,10 +5,6 @@ import { ArrowLeftIcon, SparklesIcon, CheckIcon } from "@/components/ui/Icons";
 export function FinalCTA() {
   return (
     <section className="py-20 md:py-28 bg-gradient-to-br from-[#0F766E] via-[#0D9488] to-[#042F2E] text-white relative overflow-hidden">
-      {/* Dynamic Background Patterns */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-black/25 rounded-full blur-3xl pointer-events-none" />
-
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <div className="max-w-3xl mx-auto">
           {/* Subtle Badge */}
@@ -31,11 +27,11 @@ export function FinalCTA() {
 
           {/* Action CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
-            <a href="#hero" className="w-full sm:w-auto">
+            <a href="#calculator" className="w-full sm:w-auto">
               <Button
                 variant="white"
                 size="lg"
-                className="w-full sm:w-auto text-base sm:text-lg font-black px-9 py-4 text-[#08090D] shadow-2xl hover:scale-105"
+                className="w-full sm:w-auto text-base sm:text-lg font-black px-9 py-4 text-[#08090E] shadow-2xl"
                 icon={<ArrowLeftIcon className="w-5 h-5 text-[#0D9488]" />}
                 iconPosition="left"
               >
@@ -54,7 +50,7 @@ export function FinalCTA() {
           </div>
 
           {/* Microcopy & Guarantees */}
-          <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm text-white/85 font-semibold">
+          <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm text-white/90 font-semibold">
             <div className="flex items-center gap-1.5">
               <CheckIcon className="w-4 h-4 text-[#CCFBF1]" />
               <span>بدون رأس مال مقدم</span>

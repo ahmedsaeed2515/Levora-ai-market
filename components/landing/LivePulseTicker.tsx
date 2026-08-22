@@ -75,10 +75,10 @@ export function LivePulseTicker() {
   const displayEvents = [...events, ...events];
 
   return (
-    <div className="w-full bg-[#050608] border-b border-[#1E2433] text-xs text-[#94A3B8] py-2 overflow-hidden select-none relative z-50">
+    <div className="w-full bg-[#050608] border-b border-[#1E2638] text-xs text-[#94A3B8] py-2 overflow-hidden select-none relative z-50">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
         {/* Fixed Title Label */}
-        <div className="flex items-center gap-2 pl-4 border-l border-[#1E2433] shrink-0 bg-[#050608] z-10 font-bold text-white text-[11px] sm:text-xs">
+        <div className="flex items-center gap-2 pl-4 border-l border-[#1E2638] shrink-0 bg-[#050608] z-10 font-bold text-white text-[11px] sm:text-xs">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#10B981] opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-[#10B981]" />

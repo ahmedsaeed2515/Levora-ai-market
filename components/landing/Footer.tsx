@@ -2,9 +2,9 @@ import React from "react";
 
 export function Footer() {
   return (
-    <footer className="bg-[#08090D] text-white border-t border-[#1E2433] pt-16 pb-12">
+    <footer className="bg-[#08090E] text-white border-t border-[#1E2638] pt-16 pb-12">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 pb-12 border-b border-[#1E2433]">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 pb-12 border-b border-[#1E2638]">
           {/* Brand Info Column */}
           <div className="col-span-2 space-y-4">
             <a href="#hero" className="flex items-center gap-2.5">
@@ -27,7 +27,7 @@ export function Footer() {
             </p>
 
             <div className="flex items-center gap-2 pt-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#151923] border border-[#1E2433] text-[11px] text-[#94A3B8]">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#141926] border border-[#1E2638] text-[11px] text-[#94A3B8]">
                 <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
                 جميع الأنظمة اللوجستية والمالية تعمل بكفاءة 100%
               </span>

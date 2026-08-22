@@ -1,6 +1,6 @@
 import React from "react";
 import { Badge } from "@/components/ui/Badge";
-import { CheckIcon, ZapIcon, ArrowLeftIcon } from "@/components/ui/Icons";
+import { CheckIcon, ZapIcon, ArrowLeftIcon, ShieldCheckIcon } from "@/components/ui/Icons";
 
 export function ProblemSolution() {
   const operationsList = [
@@ -14,7 +14,7 @@ export function ProblemSolution() {
   ];
 
   return (
-    <section id="how-it-works" className="py-24 md:py-32 bg-[#F8F9FB] border-b border-[#E2E6EE]">
+    <section id="how-it-works" className="py-24 md:py-32 bg-[#F8FAFC] border-b border-[#E2E8F0]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
@@ -26,12 +26,12 @@ export function ProblemSolution() {
           </h2>
           <p className="text-base sm:text-lg text-[#475569] leading-relaxed">
             النموذج التقليدي يجعلك مشتتاً في 7 مهام يومية مستنزفة للوقت والمال. في Levora، دورك
-            ينحصر في التسويق وجلب المبيعات فقط — والمنظومة تدير الباقي.
+            ينحصر في التسويق وجلب المبيعات فقط — والمنظومة تدير الباقي بدقة متناهية.
           </p>
         </div>
 
-        {/* Visual Transformation Infographic: 7 Dispersed Nodes -> 1 Central Engine */}
-        <div className="max-w-4xl mx-auto mb-14 p-6 sm:p-8 rounded-3xl bg-white border border-[#E2E6EE] shadow-sm">
+        {/* Visual Transformation Architecture: 7 Dispersed Tasks -> 1 Central Engine */}
+        <div className="max-w-4xl mx-auto mb-14 p-6 sm:p-8 rounded-3xl bg-white border border-[#E2E8F0] shadow-sm">
           <div className="text-center mb-6">
             <span className="text-xs font-bold text-[#0D9488] uppercase tracking-wider">
               مخطط التجميع التشغيلي
@@ -46,13 +46,13 @@ export function ProblemSolution() {
                 <span className="text-[10px] font-bold text-[#DC2626] bg-white px-2 py-0.5 rounded">مجهد ومكلف</span>
               </div>
               <div className="grid grid-cols-2 gap-1.5 text-[11px] text-[#7F1D1D] font-medium">
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">1. شراء المخزون</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">2. إدارة المستودع</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">3. كول سنتر التأكيد</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">4. متابعة الشحن</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">5. تحصيل الكاش</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA]">6. فحص المرتجع</span>
-                <span className="p-1.5 rounded bg-white/70 border border-[#FECACA] col-span-2 text-center">
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">1. شراء المخزون</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">2. إدارة المستودع</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">3. كول سنتر التأكيد</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">4. متابعة الشحن</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">5. تحصيل الكاش</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA]">6. فحص المرتجع</span>
+                <span className="p-1.5 rounded bg-white/80 border border-[#FECACA] col-span-2 text-center">
                   7. الحسابات والضرائب
                 </span>
               </div>
@@ -67,8 +67,8 @@ export function ProblemSolution() {
             </div>
 
             {/* 1 Unified Central Operating Engine */}
-            <div className="md:col-span-5 p-5 rounded-2xl bg-[#08090D] text-white border border-[#1E2433] space-y-3 shadow-xl">
-              <div className="flex items-center justify-between pb-2 border-b border-[#1E2433]">
+            <div className="md:col-span-5 p-5 rounded-2xl bg-[#08090E] text-white border border-[#1E2638] space-y-3 shadow-xl">
+              <div className="flex items-center justify-between pb-2 border-b border-[#1E2638]">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#10B981] animate-pulse" />
                   <span className="text-xs font-bold text-white font-mono">LEVORA ENGINE</span>
@@ -81,7 +81,7 @@ export function ProblemSolution() {
                 أنت تركز 100% على الإعلانات والتسويق.. وLevora تدير السبع مهام تلقائياً عبر بنية
                 تحتية رقمية متكاملة.
               </p>
-              <div className="p-2 rounded-lg bg-[#0F121A] border border-[#1E2433] flex items-center justify-between text-xs">
+              <div className="p-2.5 rounded-xl bg-[#0E121B] border border-[#1E2638] flex items-center justify-between text-xs">
                 <span className="text-[#94A3B8]">دورك الوحيد:</span>
                 <span className="font-bold text-[#F59E0B]">التسويق وجلب المبيعات 🚀</span>
               </div>
@@ -90,23 +90,23 @@ export function ProblemSolution() {
         </div>
 
         {/* Detailed Operations Comparison Table */}
-        <div className="max-w-4xl mx-auto bg-white rounded-3xl border border-[#E2E6EE] shadow-sm overflow-hidden">
-          <div className="grid grid-cols-12 bg-[#08090D] text-white p-4 sm:p-5 text-xs sm:text-sm font-bold border-b border-[#1E2433]">
+        <div className="max-w-4xl mx-auto bg-white rounded-3xl border border-[#E2E8F0] shadow-sm overflow-hidden">
+          <div className="grid grid-cols-12 bg-[#08090E] text-white p-4 sm:p-5 text-xs sm:text-sm font-bold border-b border-[#1E2638]">
             <div className="col-span-4 text-right">العملية التشغيلية</div>
             <div className="col-span-4 text-right text-[#94A3B8]">النموذج التقليدي (المرهق)</div>
             <div className="col-span-4 text-right text-[#F59E0B]">مع منظومة LEVORA</div>
           </div>
 
-          <div className="divide-y divide-[#E2E6EE]">
+          <div className="divide-y divide-[#E2E8F0]">
             {operationsList.map((item, idx) => (
               <div
                 key={idx}
-                className="grid grid-cols-12 p-4 sm:p-5 text-xs sm:text-sm items-center hover:bg-[#F8F9FB] transition-colors gap-2"
+                className="grid grid-cols-12 p-4 sm:p-5 text-xs sm:text-sm items-center hover:bg-[#F8FAFC] transition-colors gap-2"
               >
                 <div className="col-span-4 font-bold text-[#0F172A]">
                   {item.title}
                 </div>
-                <div className="col-span-4 text-[#94A3B8] text-xs leading-relaxed">
+                <div className="col-span-4 text-[#64748B] text-xs leading-relaxed">
                   <span className="line-through decoration-[#94A3B8]/60">{item.old}</span>
                 </div>
                 <div className="col-span-4 text-[#0F172A] font-semibold flex items-center gap-1.5 text-xs sm:text-sm">
@@ -118,7 +118,7 @@ export function ProblemSolution() {
           </div>
 
           {/* Bottom Statement Banner */}
-          <div className="p-5 sm:p-6 bg-[#08090D] text-white flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[#1E2433]">
+          <div className="p-5 sm:p-6 bg-[#08090E] text-white flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[#1E2638]">
             <div className="flex items-center gap-3 text-right">
               <div className="w-9 h-9 rounded-xl bg-[#0D9488] flex items-center justify-center text-white shrink-0">
                 <ZapIcon className="w-5 h-5" />

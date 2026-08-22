@@ -10,27 +10,27 @@ const ibmPlexArabic = IBM_Plex_Sans_Arabic({
 });
 
 export const metadata: Metadata = {
-  title: "Levora — منصة تشغيل التجارة بالعمولة المتكاملة",
+  title: "Levora — منصة تشغيل التجارة بالعمولة والدروبشيبينج في مصر",
   description:
-    "سوّق بذكاء وخلّي Levora تشغّل الباقي: اختر منتجات رابحة، روّج لها، ودعنا نتكفل بتأكيد الطلبات والشحن والتحصيل وإيداع العمولات في محفظتك.",
+    "سوّق بذكاء وخلّي Levora تدير الباقي: اختر منتجات رابحة ومفحوصة، روّج لها بحملاتك، وتكفلنا بتأكيد الطلبات بكول سنتر متخصص والشحن لـ 27 محافظة وإيداع العمولات الصافية في محفظتك.",
   keywords: [
     "Levora",
     "التجارة بالعمولة",
     "أفلييت مصر",
-    "دروبشيبينج",
+    "دروبشيبينج مصر",
     "منصة تجارة الكترونية",
     "تسويق بالعمولة",
     "تأكيد الطلبات",
-    "شحن وتحصيل",
+    "شحن وتحصيل كاش",
   ],
   authors: [{ name: "Levora Platform" }],
   creator: "Levora",
   publisher: "Levora",
   metadataBase: new URL("https://levora.market"),
   openGraph: {
-    title: "Levora — سوّق بذكاء وخلّي Levora تشغّل الباقي",
+    title: "Levora — سوّق بذكاء وخلّي Levora تدير الباقي",
     description:
-      "منصة تشغيل التجارة بالعمولة الرائدة. منتجات جاهزة، تأكيد فوري للطلبات، شحن لجميع المحافظات، وعمولات شفافة.",
+      "منصة تشغيل التجارة بالعمولة الرائدة في مصر. منتجات جاهزة، تأكيد فوري للطلبات، شحن لـ 27 محافظة، وعمولات شفافة وسحب أسبوعي.",
     url: "https://levora.market",
     siteName: "Levora",
     locale: "ar_EG",
@@ -54,7 +54,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ar" dir="rtl" className={ibmPlexArabic.variable}>
-      <body className="min-h-screen bg-[#08090D] text-[#F1F5F9] antialiased selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
+      <body className="min-h-screen bg-[#08090E] text-[#F8FAFC] antialiased selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
         {children}
       </body>
     </html>

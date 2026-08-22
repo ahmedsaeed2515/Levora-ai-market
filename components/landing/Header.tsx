@@ -39,8 +39,8 @@ export function Header() {
       <div
         className={`w-full transition-all duration-300 ${
           scrolled
-            ? "bg-[#08090D]/95 backdrop-blur-md border-b border-[#1E2433] py-2.5 shadow-xl shadow-black/40"
-            : "bg-[#08090D]/80 backdrop-blur-sm py-4 border-b border-[#1E2433]/60"
+            ? "bg-[#08090E]/95 backdrop-blur-md border-b border-[#1E2638] py-2.5 shadow-xl shadow-black/40"
+            : "bg-[#08090E]/80 backdrop-blur-sm py-4 border-b border-[#1E2638]/60"
         }`}
       >
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -50,7 +50,7 @@ export function Header() {
               href="#hero"
               className="flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0D9488] rounded-lg p-1"
             >
-              {/* Minimalist Abstract Mark */}
+              {/* Minimalist Architectural Mark */}
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#0D9488] to-[#0F766E] flex items-center justify-center shadow-md shadow-[#0D9488]/20 group-hover:scale-105 transition-transform duration-200">
                 <span className="text-white font-bold text-base tracking-tighter">L</span>
               </div>
@@ -65,7 +65,7 @@ export function Header() {
             </a>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center gap-1 bg-[#0F121A]/90 border border-[#1E2433] px-4 py-1.5 rounded-full backdrop-blur-sm">
+            <nav className="hidden lg:flex items-center gap-1 bg-[#0E121B]/90 border border-[#1E2638] px-4 py-1.5 rounded-full backdrop-blur-sm">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
@@ -85,7 +85,7 @@ export function Header() {
               >
                 دخول المسوقين
               </a>
-              <a href="#hero">
+              <a href="#calculator">
                 <Button
                   variant="teal"
                   size="sm"
@@ -100,7 +100,7 @@ export function Header() {
 
             {/* Mobile Menu Toggle Button */}
             <div className="flex sm:hidden items-center gap-2">
-              <a href="#hero">
+              <a href="#calculator">
                 <Button variant="teal" size="sm" className="!py-1.5 !px-3 !text-xs">
                   ابدأ البيع مجانًا
                 </Button>
@@ -108,7 +108,7 @@ export function Header() {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 text-[#94A3B8] hover:text-white rounded-lg border border-[#1E2433] bg-[#0F121A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0D9488]"
+                className="p-2 text-[#94A3B8] hover:text-white rounded-lg border border-[#1E2638] bg-[#0E121B] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0D9488]"
                 aria-label={mobileMenuOpen ? "إغلاق القائمة" : "فتح القائمة"}
               >
                 {mobileMenuOpen ? <XIcon className="w-5 h-5" /> : <MenuIcon className="w-5 h-5" />}
@@ -119,21 +119,21 @@ export function Header() {
 
         {/* Mobile Drawer Menu */}
         {mobileMenuOpen && (
-          <div className="sm:hidden bg-[#08090D]/95 border-b border-[#1E2433] backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 transition-all duration-200 mt-2">
+          <div className="sm:hidden bg-[#08090E]/95 border-b border-[#1E2638] backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 transition-all duration-200 mt-2">
             <div className="flex flex-col space-y-1">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="px-3 py-2.5 text-xs font-semibold text-[#CBD5E1] hover:text-white hover:bg-[#151923] rounded-lg transition-colors"
+                  className="px-3 py-2.5 text-xs font-semibold text-[#CBD5E1] hover:text-white hover:bg-[#141926] rounded-lg transition-colors"
                 >
                   {link.label}
                 </a>
               ))}
             </div>
 
-            <div className="pt-3 border-t border-[#1E2433] flex flex-col gap-2">
+            <div className="pt-3 border-t border-[#1E2638] flex flex-col gap-2">
               <a
                 href="#control-center"
                 onClick={() => setMobileMenuOpen(false)}
@@ -141,7 +141,7 @@ export function Header() {
               >
                 دخول المسوقين
               </a>
-              <a href="#hero" onClick={() => setMobileMenuOpen(false)}>
+              <a href="#calculator" onClick={() => setMobileMenuOpen(false)}>
                 <Button variant="teal" size="md" className="w-full justify-center">
                   ابدأ البيع مجانًا
                 </Button>

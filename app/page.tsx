@@ -17,7 +17,7 @@ import { MobileStickyBar } from "@/components/landing/MobileStickyBar";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#08090D] text-[#F1F5F9] flex flex-col font-sans selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
+    <main className="min-h-screen bg-[#08090E] text-[#F8FAFC] flex flex-col font-sans selection:bg-[#0D9488]/30 selection:text-[#CCFBF1]">
       {/* Sticky Header + Live Pulse Ticker */}
       <Header />
 
